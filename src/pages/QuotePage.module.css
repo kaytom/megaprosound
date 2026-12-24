@@ -1,0 +1,125 @@
+.list {
+  padding: 1.4rem;
+  background: var(--navy-900);
+  color: var(--white);
+  border-radius: var(--radius-lg);
+}
+
+/* On phones show the list above the form */
+@media (max-width: 959px) {
+  .list {
+    order: -1;
+  }
+}
+
+.listHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--line-dark);
+}
+
+.listTitle {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: var(--step-2);
+}
+
+.listTitle svg {
+  color: var(--gold-400);
+}
+
+.badge {
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  background: var(--gold-500);
+  color: var(--navy-950);
+  font-size: 0.8rem;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.empty {
+  display: grid;
+  gap: 1rem;
+  justify-items: start;
+  padding-top: 1rem;
+  color: var(--muted-on-dark);
+}
+
+.lines {
+  list-style: none;
+}
+
+.line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  padding: 0.85rem 0;
+  border-bottom: 1px solid var(--line-dark);
+}
+
+.name {
+  flex: 1 1 12rem;
+  font-weight: 700;
+  color: var(--white);
+  text-decoration: none;
+}
+
+.name:hover {
+  color: var(--gold-300);
+  text-decoration: underline;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.qty {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--line-dark);
+  border-radius: var(--radius-sm);
+}
+
+.qty button,
+.remove {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  background: none;
+  border: 0;
+  color: var(--white);
+}
+
+.qty output {
+  min-width: 1.75rem;
+  text-align: center;
+  font-weight: 800;
+}
+
+.remove {
+  color: var(--muted-on-dark);
+}
+
+.remove:hover {
+  color: #ff9b8f;
+}
+
+.more {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: 0.5rem;
+  font-weight: 800;
+  color: var(--gold-400);
+  text-decoration: none;
+}

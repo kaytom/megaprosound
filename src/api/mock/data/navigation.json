@@ -1,0 +1,237 @@
+{
+  "primary": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Hire",
+      "href": "/hire",
+      "groups": [
+        {
+          "label": "Sound Equipment",
+          "href": "/hire/sound-equipment",
+          "children": [
+            {
+              "label": "Line Array Systems",
+              "href": "/hire/sound-equipment?sub=line-arrays"
+            },
+            {
+              "label": "Full-Range Speakers",
+              "href": "/hire/sound-equipment?sub=full-range-speakers"
+            },
+            {
+              "label": "Subwoofers",
+              "href": "/hire/sound-equipment?sub=subwoofers"
+            },
+            {
+              "label": "Stage Monitors",
+              "href": "/hire/sound-equipment?sub=stage-monitors"
+            },
+            {
+              "label": "Digital Mixing Desks",
+              "href": "/hire/sound-equipment?sub=digital-mixers"
+            },
+            {
+              "label": "Analogue Mixing Desks",
+              "href": "/hire/sound-equipment?sub=analogue-mixers"
+            },
+            {
+              "label": "Power Amplifiers",
+              "href": "/hire/sound-equipment?sub=power-amplifiers"
+            }
+          ]
+        },
+        {
+          "label": "Musical Instruments",
+          "href": "/hire/musical-instruments",
+          "children": [
+            {
+              "label": "Drum Kits",
+              "href": "/hire/musical-instruments?sub=drums-percussion"
+            },
+            {
+              "label": "Keyboards & Synthesizers",
+              "href": "/hire/musical-instruments?sub=keyboards"
+            },
+            {
+              "label": "Bass Amplifiers",
+              "href": "/hire/musical-instruments?sub=instrument-amps"
+            }
+          ]
+        },
+        {
+          "label": "Lighting & Effects",
+          "href": "/hire/lighting-effects",
+          "children": [
+            {
+              "label": "Moving Head Beams",
+              "href": "/hire/lighting-effects?sub=moving-heads"
+            },
+            {
+              "label": "LED Par Cans & Wash",
+              "href": "/hire/lighting-effects?sub=led-lighting"
+            },
+            {
+              "label": "Lighting Control",
+              "href": "/hire/lighting-effects?sub=lighting-control"
+            }
+          ]
+        }
+      ],
+      "footerLinks": [
+        {
+          "label": "Browse all hire equipment",
+          "href": "/hire"
+        },
+        {
+          "label": "Kit for sale",
+          "href": "/sales"
+        }
+      ]
+    },
+    {
+      "label": "Sales",
+      "href": "/sales"
+    },
+    {
+      "label": "Services",
+      "href": "/services",
+      "groups": [
+        {
+          "label": "What we do",
+          "href": "/services",
+          "children": [
+            {
+              "label": "Equipment Hire",
+              "href": "/services/equipment-hire",
+              "description": "Dry hire or delivered and set up",
+              "icon": "speaker"
+            },
+            {
+              "label": "Equipment Sales",
+              "href": "/services/equipment-sales",
+              "description": "New and ex-hire kit, with advice",
+              "icon": "shopping-bag"
+            },
+            {
+              "label": "Sound System Installation",
+              "href": "/services/installation",
+              "description": "Churches, venues, bars and studios",
+              "icon": "wrench"
+            },
+            {
+              "label": "Live Recording Studio",
+              "href": "/services/live-recording",
+              "description": "Multitrack recording of live sessions",
+              "icon": "waveform"
+            },
+            {
+              "label": "Event Production",
+              "href": "/services/event-production",
+              "description": "Corporate and personal events",
+              "icon": "calendar"
+            },
+            {
+              "label": "Live Band & Saxophone",
+              "href": "/services/live-band",
+              "description": "MegaLive Entertainment",
+              "icon": "music"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Our Work",
+      "href": "/our-work"
+    },
+    {
+      "label": "About",
+      "href": "/about"
+    }
+  ],
+  "headerCta": {
+    "label": "Get a Quote",
+    "href": "/quote"
+  },
+  "footer": [
+    {
+      "heading": "Hire",
+      "links": [
+        {
+          "label": "Sound Equipment",
+          "href": "/hire/sound-equipment"
+        },
+        {
+          "label": "Musical Instruments",
+          "href": "/hire/musical-instruments"
+        },
+        {
+          "label": "Lighting & Effects",
+          "href": "/hire/lighting-effects"
+        }
+      ]
+    },
+    {
+      "heading": "Services",
+      "links": [
+        {
+          "label": "Equipment Hire",
+          "href": "/services/equipment-hire"
+        },
+        {
+          "label": "Equipment Sales",
+          "href": "/services/equipment-sales"
+        },
+        {
+          "label": "Installation",
+          "href": "/services/installation"
+        },
+        {
+          "label": "Live Recording",
+          "href": "/services/live-recording"
+        },
+        {
+          "label": "Event Production",
+          "href": "/services/event-production"
+        },
+        {
+          "label": "Live Band & Saxophone",
+          "href": "/services/live-band"
+        }
+      ]
+    },
+    {
+      "heading": "Company",
+      "links": [
+        {
+          "label": "About Us",
+          "href": "/about"
+        },
+        {
+          "label": "Our Work",
+          "href": "/our-work"
+        },
+        {
+          "label": "FAQs",
+          "href": "/faqs"
+        },
+        {
+          "label": "Request a Quote",
+          "href": "/quote"
+        }
+      ]
+    }
+  ],
+  "legal": [
+    {
+      "label": "Terms of Hire",
+      "href": "/terms-of-hire"
+    },
+    {
+      "label": "Privacy Policy",
+      "href": "/privacy-policy"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Mega Prosound",
+  "shortName": "MGS",
+  "tagline": "Sound That Brings It All to Live",
+  "description": "Professional sound and musical equipment hire, sales and installation for shows, events, churches and live recording across the UK.",
+  "phone": { "display": "+44 7946 225579", "e164": "+447946225579" },
+  "whatsapp": { "display": "+44 7946 225579", "e164": "447946225579" },
+  "email": "info@megaprosound.com",
+  "serviceArea": "Based in the UK, delivering and setting up nationwide",
+  "address": "Sale, M33, South Manchester",
+  "socials": [
+    { "platform": "instagram", "handle": "@megaprosounduk", "url": "https://www.instagram.com/megaprosounduk/" },
+    { "platform": "facebook", "handle": "Mega Prosound", "url": "https://www.facebook.com/megapraise" }
+  ],
+  "companyNumber": null,
+  "vatNumber": null
+}

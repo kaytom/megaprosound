@@ -1,0 +1,20 @@
+[
+  {
+    "id": "t1",
+    "quote": "Sample review — replace with a genuine client testimonial. Talk about how the sound was on the day and how easy the team was to work with.",
+    "author": "Client name",
+    "context": "Wedding reception"
+  },
+  {
+    "id": "t2",
+    "quote": "Sample review — replace with a genuine client testimonial about a church or corporate event.",
+    "author": "Client name",
+    "context": "Church convention"
+  },
+  {
+    "id": "t3",
+    "quote": "Sample review — replace with a genuine client testimonial about an installation or equipment purchase.",
+    "author": "Client name",
+    "context": "Sound installation"
+  }
+]

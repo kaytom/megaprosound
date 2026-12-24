@@ -1,0 +1,60 @@
+{
+  "about": {
+    "slug": "about",
+    "title": "About Mega Prosound",
+    "intro": "We are a team of musicians and sound engineers who hire, sell and install professional audio and musical equipment — and who still play live every week.",
+    "image": { "src": "/images/olakunle-sax.jpg", "alt": "Olakunle Mega, founder of Mega Prosound" },
+    "sections": [
+      {
+        "heading": "Our story",
+        "body": [
+          "Mega Prosound grew out of years on stage. Performing at weddings, corporate events and churches, we saw how often great events were let down by poor sound. So we built a company to fix that: dependable equipment, set up by people who know what a performance needs.",
+          "Today we supply sound systems, instruments and lighting for events of every size, record live performances, and design permanent installations for churches and venues."
+        ]
+      },
+      {
+        "heading": "What we believe",
+        "body": ["Good sound should be invisible. When it's right, nobody notices the equipment — they just enjoy the moment."],
+        "bullets": [
+          "Recommend only what the event really needs",
+          "Keep every item clean, tested and ready",
+          "Turn up early, finish tidy",
+          "Be honest about prices and timings"
+        ]
+      },
+      {
+        "heading": "Meet the founder",
+        "body": [
+          "Olakunle Mega is a vocalist, saxophonist and band leader with MegaLive Entertainment. His experience on stage shapes how Mega Prosound works: every system we supply is one we'd be happy to perform through ourselves."
+        ]
+      }
+    ]
+  },
+  "privacy-policy": {
+    "slug": "privacy-policy",
+    "title": "Privacy Policy",
+    "intro": "This draft explains how Mega Prosound collects and uses personal information. Have it reviewed before launch.",
+    "image": null,
+    "updatedAt": "2026-10-17",
+    "sections": [
+      { "heading": "Who we are", "body": ["Mega Prosound provides sound and musical equipment hire, sales, installation and event services in the United Kingdom. For any privacy question, contact info@megaprosound.com."] },
+      { "heading": "What we collect", "body": ["When you send an enquiry or quote request we collect your name, email address, phone number, event details and any message you include."] },
+      { "heading": "How we use it", "body": ["We use your information only to respond to your enquiry, prepare quotes, deliver our services and keep records required by law. We do not sell your data."] },
+      { "heading": "How long we keep it", "body": ["Enquiries that do not lead to a booking are deleted after 12 months. Booking records are kept for as long as UK accounting rules require."] },
+      { "heading": "Your rights", "body": ["Under UK GDPR you can ask to see, correct or delete your personal data, and you can complain to the Information Commissioner's Office (ico.org.uk)."] }
+    ]
+  },
+  "terms-of-hire": {
+    "slug": "terms-of-hire",
+    "title": "Terms of Hire",
+    "intro": "Draft summary of hire terms. Replace with your full terms, reviewed by a solicitor, before launch.",
+    "image": null,
+    "updatedAt": "2026-10-17",
+    "sections": [
+      { "heading": "Bookings and deposits", "body": ["A booking is confirmed when we receive your signed quote and deposit. The balance is due before the hire date."] },
+      { "heading": "Care of equipment", "body": ["Equipment must be used as intended, kept dry and protected from damage and theft while in your care."] },
+      { "heading": "Damage and loss", "body": ["The hirer is responsible for loss of or damage to equipment during the hire period, other than fair wear and tear."] },
+      { "heading": "Cancellations", "body": ["Cancellation charges depend on how much notice is given. The schedule will be set out in your full terms."] }
+    ]
+  }
+}

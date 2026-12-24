@@ -1,0 +1,152 @@
+{
+  "hero": {
+    "eyebrow": "Pro Audio • Live Events • Installations",
+    "title": "Sound that brings it all",
+    "highlight": "to live.",
+    "subtitle": "Professional sound systems, musical instruments and lighting for hire or sale. Delivered, installed and run by people who play live themselves.",
+    "primaryCta": {
+      "label": "Browse hire equipment",
+      "href": "/hire"
+    },
+    "secondaryCta": {
+      "label": "Plan my event",
+      "href": "/quote"
+    },
+    "image": {
+      "src": "/images/hero-stage.jpg",
+      "alt": "Line array speakers, digital mixing desk, saxophone and drum kit on a live stage"
+    },
+    "badges": [
+      "Dry hire or full crew",
+      "Delivery & set-up",
+      "Weddings • Corporate • Church"
+    ]
+  },
+  "marquee": [
+    "Equipment hire",
+    "Equipment sales",
+    "Sound system installation",
+    "Live recording",
+    "Musical instrument hire",
+    "Corporate & personal events"
+  ],
+  "intro": {
+    "eyebrow": "Why Mega Prosound",
+    "title": "From a single speaker to a full stage, sorted.",
+    "text": "We are musicians and sound engineers first. That means we know what a band needs on stage, what a pastor needs on the mic and what a wedding party needs on the dance floor. Tell us about your event and we will put together the right kit — nothing you don't need, nothing missing on the day.",
+    "points": [
+      "Clean, well-maintained, PAT-tested equipment",
+      "Advice from engineers who run live shows",
+      "Delivery, set-up and an engineer on the night",
+      "Kit for sale, with installation if you need it"
+    ]
+  },
+  "featuredCategorySlugs": [
+    "sound-equipment",
+    "musical-instruments",
+    "lighting-effects"
+  ],
+  "featuredProductSlugs": [
+    "admark-dual-8-line-array",
+    "martin-audio-x218-blackline",
+    "behringer-wing",
+    "yamaha-custom-acoustic-drum-kit",
+    "yamaha-motif-xs7"
+  ],
+  "eventTypes": {
+    "title": "Built for every kind of event",
+    "subtitle": "The same pro kit, scaled to the room and the audience.",
+    "items": [
+      {
+        "icon": "heart",
+        "title": "Weddings",
+        "text": "Ceremony mics, speeches, live band and dance-floor sound and lighting."
+      },
+      {
+        "icon": "briefcase",
+        "title": "Corporate events",
+        "text": "Conferences, awards nights and launches with clear, reliable audio."
+      },
+      {
+        "icon": "party",
+        "title": "Private parties",
+        "text": "Birthdays, anniversaries and celebrations, from DJ rigs to full bands."
+      },
+      {
+        "icon": "church",
+        "title": "Church & worship",
+        "text": "Services, conventions and outreach — plus permanent installations."
+      },
+      {
+        "icon": "music",
+        "title": "Concerts & live music",
+        "text": "Line arrays, monitors, backline and engineers for live performance."
+      },
+      {
+        "icon": "waveform",
+        "title": "Live recording",
+        "text": "Multitrack capture of performances, rehearsals and services."
+      }
+    ]
+  },
+  "process": {
+    "title": "How hiring works",
+    "subtitle": "Four steps from enquiry to applause.",
+    "steps": [
+      {
+        "title": "Tell us about your event",
+        "text": "Add kit to your quote list or just describe the venue, guest numbers and what's happening."
+      },
+      {
+        "title": "Get a tailored quote",
+        "text": "We recommend the right system and send a clear, itemised quote — usually the same day."
+      },
+      {
+        "title": "We deliver and set up",
+        "text": "Collect from us, or we deliver, install and sound-check before your guests arrive."
+      },
+      {
+        "title": "Enjoy the show",
+        "text": "Keep an engineer on hand all night, or let us collect everything afterwards."
+      }
+    ]
+  },
+  "whyUs": {
+    "title": "Pro sound without the stress",
+    "subtitle": "What you can count on when you work with us.",
+    "features": [
+      {
+        "icon": "shield",
+        "title": "Reliable kit",
+        "text": "Professional-grade equipment, checked and tested before every hire."
+      },
+      {
+        "icon": "headphones",
+        "title": "Engineers who perform",
+        "text": "Our team plays and mixes live, so we know what sounds right."
+      },
+      {
+        "icon": "truck",
+        "title": "Delivery & set-up",
+        "text": "Drop-off, installation and collection on a schedule that suits you."
+      },
+      {
+        "icon": "clock",
+        "title": "Fast quotes",
+        "text": "Clear, itemised pricing with no surprises on the invoice."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Let's talk about your event",
+    "text": "Send us the date, the venue and what you have in mind. We'll come back with a recommendation and a quote.",
+    "primaryCta": {
+      "label": "Request a quote",
+      "href": "/quote"
+    },
+    "secondaryCta": {
+      "label": "Call +44 7946 225579",
+      "href": "tel:+447946225579"
+    }
+  }
+}

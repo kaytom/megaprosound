@@ -1,0 +1,123 @@
+.intro {
+  display: grid;
+  gap: clamp(2rem, 1rem + 4vw, 4.5rem);
+  align-items: center;
+}
+
+@media (min-width: 900px) {
+  .intro {
+    grid-template-columns: 1.15fr 0.85fr;
+  }
+}
+
+.introCopy > div {
+  margin-bottom: 1.25rem;
+}
+
+.lead {
+  font-size: var(--step-1);
+  color: var(--ink-2);
+}
+
+.points {
+  list-style: none;
+  display: grid;
+  gap: 0.6rem;
+  margin: 1.5rem 0 1rem;
+}
+
+@media (min-width: 600px) {
+  .points {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.points li {
+  display: flex;
+  gap: 0.6rem;
+  align-items: flex-start;
+  font-weight: 700;
+}
+
+.points svg {
+  flex-shrink: 0;
+  margin-top: 0.15rem;
+  padding: 2px;
+  border-radius: 50%;
+  background: var(--gold-500);
+  color: var(--navy-950);
+}
+
+.introMedia {
+  position: relative;
+  max-width: 480px;
+  width: 100%;
+  justify-self: center;
+}
+
+.introMedia > div:first-child {
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+}
+
+/* Offset gold frame behind the photo */
+.introMedia::before {
+  content: '';
+  position: absolute;
+  inset: 18px -18px -18px 18px;
+  border: 2px solid var(--gold-500);
+  border-radius: var(--radius-lg);
+  z-index: 0;
+}
+
+.introMedia > * {
+  position: relative;
+  z-index: 1;
+}
+
+.introBadge {
+  position: absolute !important;
+  left: -0.75rem;
+  bottom: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  max-width: 15rem;
+  padding: 0.9rem 1.1rem;
+  background: var(--navy-900);
+  color: var(--white);
+  border-left: 4px solid var(--gold-500);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow);
+  font-size: 0.9rem;
+}
+
+.introBadge strong {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+}
+
+.introBadge span {
+  color: var(--muted-on-dark);
+}
+
+@media (max-width: 599px) {
+  .introMedia::before {
+    inset: 12px -10px -12px 10px;
+  }
+
+  .introBadge {
+    left: 0.75rem;
+  }
+}
+
+.catGrid,
+.serviceGrid {
+  list-style: none;
+  display: grid;
+  gap: clamp(1rem, 0.7rem + 1vw, 1.5rem);
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr));
+}
+
+.serviceGrid {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+}

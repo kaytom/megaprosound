@@ -1,0 +1,170 @@
+/* Layout helpers shared by inner pages */
+
+.split {
+  display: grid;
+  gap: clamp(2rem, 1rem + 3vw, 4rem);
+  align-items: start;
+}
+
+@media (min-width: 960px) {
+  .split {
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.9fr);
+  }
+
+  .splitEven {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sticky {
+    position: -webkit-sticky;
+    position: sticky;
+    top: calc(var(--header-h) + 1.5rem);
+  }
+}
+
+.prose {
+  max-width: 46rem;
+  color: var(--ink-2);
+  font-size: 1.05rem;
+}
+
+.prose h2 {
+  margin: 2.25rem 0 0.75rem;
+  font-size: var(--step-3);
+  color: var(--navy-900);
+}
+
+.prose h2:first-child {
+  margin-top: 0;
+}
+
+.prose p + p {
+  margin-top: 1rem;
+}
+
+.prose ul {
+  margin: 1rem 0 0;
+  padding-left: 1.25rem;
+  display: grid;
+  gap: 0.4rem;
+}
+
+.prose li::marker {
+  color: var(--gold-600);
+}
+
+.panel {
+  padding: clamp(1.4rem, 1rem + 1.5vw, 2.2rem);
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+}
+
+.panelDark {
+  padding: clamp(1.4rem, 1rem + 1.5vw, 2.2rem);
+  background: var(--navy-900);
+  color: var(--white);
+  border-radius: var(--radius-lg);
+}
+
+.panelTitle {
+  font-size: var(--step-2);
+  margin-bottom: 1rem;
+}
+
+.checks {
+  list-style: none;
+  display: grid;
+  gap: 0.65rem;
+}
+
+.checks li {
+  display: flex;
+  gap: 0.6rem;
+  align-items: flex-start;
+  font-weight: 600;
+}
+
+.checks svg {
+  flex-shrink: 0;
+  margin-top: 0.2rem;
+  color: var(--gold-500);
+}
+
+.cardGrid {
+  list-style: none;
+  display: grid;
+  gap: clamp(1rem, 0.7rem + 1vw, 1.5rem);
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+}
+
+.cardGrid > li {
+  display: flex;
+}
+
+.cardGrid > li > * {
+  flex: 1;
+}
+
+.rounded {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.updated {
+  margin-top: 0.75rem;
+  font-size: 0.88rem;
+  color: var(--muted-on-dark);
+}
+
+.ctaRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.75rem;
+}
+
+.contactList {
+  list-style: none;
+  display: grid;
+  gap: 0.25rem;
+}
+
+.contactList li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.contactList li > svg {
+  flex-shrink: 0;
+  margin-top: 0.75rem;
+  color: var(--gold-400);
+}
+
+.contactList a,
+.contactList span {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--white);
+  font-weight: 700;
+  text-decoration: none;
+  word-break: break-word;
+}
+
+.contactList a:hover {
+  color: var(--gold-300);
+  text-decoration: underline;
+}
+
+.muted {
+  color: var(--muted-on-dark);
+  font-size: 0.92rem;
+}
+
+.aside {
+  display: grid;
+  gap: 1.25rem;
+  max-width: 560px;
+}

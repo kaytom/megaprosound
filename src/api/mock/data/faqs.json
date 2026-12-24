@@ -1,0 +1,8 @@
+[
+  { "id": "f1", "topic": "hire", "question": "Do I need technical experience to hire equipment?", "answer": "No. We can deliver, set up and sound-check everything, and we can supply an engineer to run it for the whole event. If you prefer dry hire, we'll show you how it works when you collect." },
+  { "id": "f2", "topic": "hire", "question": "How far in advance should I book?", "answer": "As early as you can, especially for Saturdays from May to September and the Christmas period. Short-notice bookings are often possible, so call us to check." },
+  { "id": "f3", "topic": "hire", "question": "Is a deposit required?", "answer": "A deposit secures your date and equipment. The amount depends on the size of the hire and is shown on your quote. See our Terms of Hire for full details." },
+  { "id": "f4", "topic": "events", "question": "Can you work with my venue's restrictions?", "answer": "Yes. Many venues have sound limiters, load-in times or smoke-detector rules. Share your venue's guidance with us and we'll plan around it." },
+  { "id": "f5", "topic": "sales", "question": "Do you install the equipment you sell?", "answer": "Yes. We can deliver, install and train your team, and offer ongoing support and servicing." },
+  { "id": "f6", "topic": "general", "question": "Which areas do you cover?", "answer": "We are based in the UK and deliver nationwide. Delivery costs depend on distance and are included in your quote." }
+]

@@ -1,0 +1,119 @@
+.skeleton {
+  display: block;
+  background: linear-gradient(90deg, var(--paper-2) 0%, #f7f4ee 50%, var(--paper-2) 100%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+  from {
+    background-position: 200% 0;
+  }
+  to {
+    background-position: -200% 0;
+  }
+}
+
+.cardGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr));
+  gap: var(--space-5);
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  padding: 0.75rem 0.75rem 1.25rem;
+  background: var(--white);
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+}
+
+.media {
+  padding-top: 72%;
+  margin-bottom: 0.5rem;
+}
+
+.pageLoader {
+  display: grid;
+  place-items: center;
+  min-height: 60vh;
+  color: var(--gold-500);
+}
+
+.bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 5px;
+  height: 36px;
+}
+
+.bars i {
+  display: block;
+  width: 6px;
+  height: 100%;
+  background: currentColor;
+  border-radius: 2px;
+  transform-origin: bottom;
+  animation: bounce 1s ease-in-out infinite;
+}
+
+.bars i:nth-child(2) {
+  animation-delay: -0.2s;
+}
+.bars i:nth-child(3) {
+  animation-delay: -0.4s;
+}
+.bars i:nth-child(4) {
+  animation-delay: -0.6s;
+}
+.bars i:nth-child(5) {
+  animation-delay: -0.8s;
+}
+
+@keyframes bounce {
+  0%,
+  100% {
+    transform: scaleY(0.25);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  max-width: 34rem;
+  margin: 2rem auto;
+  padding: 2.5rem 1.5rem;
+  text-align: center;
+  color: var(--ink-2);
+  background: var(--white);
+  border: 1px dashed var(--line);
+  border-radius: var(--radius-lg);
+}
+
+.state svg {
+  color: var(--gold-600);
+}
+
+.stateTitle {
+  font-size: var(--step-2);
+  color: var(--ink);
+}
+
+.sample {
+  display: inline-block;
+  padding: 0.2rem 0.5rem;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #7a2e0e;
+  background: #fde7c7;
+  border-radius: 4px;
+}

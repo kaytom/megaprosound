@@ -1,0 +1,104 @@
+.header {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(2.5rem, 2rem + 3vw, 4.5rem) 0 clamp(2.25rem, 1.75rem + 2.5vw, 4rem);
+  background: var(--navy-950);
+  color: var(--white);
+  isolation: isolate;
+}
+
+.bg {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background-size: cover;
+  background-position: center 30%;
+  opacity: 0.32;
+}
+
+.bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, var(--navy-950) 15%, rgba(7, 13, 24, 0.55) 100%);
+}
+
+/* Faint stage-grid lines */
+.grid {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 48px 48px;
+  -webkit-mask-image: linear-gradient(180deg, #000, transparent 90%);
+  mask-image: linear-gradient(180deg, #000, transparent 90%);
+}
+
+.header::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--gold-500), var(--gold-300) 40%, transparent);
+}
+
+.inner {
+  position: relative;
+}
+
+.crumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.4rem;
+  list-style: none;
+  margin-bottom: 1.25rem;
+  font-size: 0.85rem;
+  color: var(--muted-on-dark);
+}
+
+.crumbs li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.crumbs a {
+  color: var(--muted-on-dark);
+  text-decoration: none;
+}
+
+.crumbs a:hover {
+  color: var(--gold-300);
+  text-decoration: underline;
+}
+
+.crumbs [aria-current] {
+  color: var(--white);
+}
+
+.eyebrow {
+  margin-bottom: 0.75rem;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold-400);
+}
+
+.title {
+  font-size: var(--step-5);
+  font-stretch: 108%;
+  max-width: 18ch;
+}
+
+.intro {
+  margin-top: 1rem;
+  max-width: 44rem;
+  font-size: var(--step-1);
+  color: #c9d1df;
+}

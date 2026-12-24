@@ -1,0 +1,46 @@
+.list {
+  border-top: 1px solid var(--line);
+}
+
+.item {
+  border-bottom: 1px solid var(--line);
+}
+
+.q {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 64px;
+  padding: 1rem 0;
+  list-style: none;
+  cursor: pointer;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: var(--step-1);
+  color: var(--navy-900);
+}
+
+.q::-webkit-details-marker {
+  display: none;
+}
+
+.q::marker {
+  content: '';
+}
+
+.icon {
+  flex-shrink: 0;
+  color: var(--gold-600);
+  transition: transform 0.2s var(--ease);
+}
+
+.item[open] .icon {
+  transform: rotate(45deg);
+}
+
+.a {
+  padding: 0 0 1.4rem;
+  max-width: 48rem;
+  color: var(--ink-2);
+}

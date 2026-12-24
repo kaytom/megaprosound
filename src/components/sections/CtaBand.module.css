@@ -1,0 +1,64 @@
+.band {
+  position: relative;
+  overflow: hidden;
+  background: var(--gold-500);
+  color: var(--navy-950);
+  padding-block: clamp(3rem, 2rem + 4vw, 5rem);
+  isolation: isolate;
+}
+
+/* Concentric "speaker cone" rings */
+.band::before {
+  content: '';
+  position: absolute;
+  right: -120px;
+  top: 50%;
+  width: 520px;
+  height: 520px;
+  transform: translateY(-50%);
+  z-index: -1;
+  border-radius: 50%;
+  background: repeating-radial-gradient(circle, transparent 0 26px, rgba(13, 22, 38, 0.09) 26px 28px);
+}
+
+.inner {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+@media (min-width: 900px) {
+  .inner {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+.copy {
+  max-width: 40rem;
+}
+
+.title {
+  font-size: var(--step-4);
+  font-stretch: 108%;
+  text-transform: uppercase;
+}
+
+.text {
+  margin-top: 0.75rem;
+  font-size: var(--step-1);
+  color: #2a2210;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+@media (max-width: 479px) {
+  .actions > * {
+    flex: 1 1 100%;
+  }
+}

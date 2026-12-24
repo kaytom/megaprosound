@@ -1,0 +1,1389 @@
+[
+  {
+    "slug": "admark-dual-8-line-array",
+    "name": "Admark L3A 3-Way Dual 8\" Active Line Array Speakers",
+    "categorySlug": "sound-equipment",
+    "subcategorySlug": "line-arrays",
+    "availability": [
+      "hire"
+    ],
+    "dayRate": null,
+    "weekendRate": null,
+    "salePrice": null,
+    "summary": "Admark L3A three-way active line array: shown as a stack of 4 tops on 2 subs.",
+    "description": "The Admark L3A is a three-way active line array system with twin 8\" low-frequency drivers. Fly them or ground-stack them for even, long-throw coverage across large audiences, and pair with our Admark dual 15\" line array subwoofers for a complete system.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "3-way active line array element"
+      },
+      {
+        "label": "Low frequency",
+        "value": "2 × 8\""
+      },
+      {
+        "label": "Use",
+        "value": "Flown or ground-stacked"
+      }
+    ],
+    "includes": [
+      "Rigging hardware on request",
+      "Power and signal cables"
+    ],
+    "image": {
+      "src": "/images/equipment/admark-line-array-dual-8.jpg",
+      "alt": "Admark L3A line array system: four dual 8-inch tops stacked on two dual 15-inch subwoofers",
+      "fit": "contain"
+    },
+    "tags": [
+      "concert",
+      "festival",
+      "church",
+      "line array"
+    ],
+    "featured": true,
+    "inStock": true
+  },
+  {
+    "slug": "admark-dual-15-line-array-sub",
+    "name": "Admark Dual 15\" Active Line Array Subwoofers",
+    "categorySlug": "sound-equipment",
+    "subcategorySlug": "line-arrays",
+    "availability": [
+      "hire"
+    ],
+    "dayRate": null,
+    "weekendRate": null,
+    "salePrice": null,
+    "summary": "Twin 15\" active subs designed to fly or stack with the Admark line array.",
+    "description": "Admark active line array subwoofers loaded with two 15\" drivers. Built to partner the Admark dual 8\" line array tops, adding deep, punchy low end to concerts and large events.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Active line array subwoofer"
+      },
+      {
+        "label": "Drivers",
+        "value": "2 × 15\""
+      },
+      {
+        "label": "Pairs with",
+        "value": "Admark dual 8\" line array"
+      }
+    ],
+    "includes": [
+      "Power and signal cables"
+    ],
+    "image": {
+      "src": "/images/equipment/admark-line-array-sub-dual-15.jpg",
+      "alt": "Two Admark dual 15-inch active line array subwoofers stacked",
+      "fit": "contain"
+    },
+    "tags": [
+      "concert",
+      "festival",
+      "line array",
+      "bass"
+    ],
+    "featured": false,
+    "inStock": true
+  },
+  {
+    "slug": "admark-point-source-long-throw",
+    "name": "Admark Point Source Long-Throw Full-Range Speakers",
+    "categorySlug": "sound-equipment",
+    "subcategorySlug": "full-range-speakers",
+    "availability": [
+      "hire"
+    ],
+    "dayRate": null,
+    "weekendRate": null,
+    "salePrice": null,
+    "summary": "Long-throw point source cabinets that push clear sound to the back of large rooms and outdoor sites.",
+    "description": "Admark full-range point source speakers designed for long-throw coverage. A great choice for outdoor events, halls and venues where you need intelligibility at distance without flying a line array.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Point source, full-range"
+      },
+      {
+        "label": "Coverage",
+        "value": "Long throw"
+      }
+    ],
+    "includes": [
+      "Power and signal cables"
+    ],
+    "image": {
+      "src": "/images/equipment/admark-point-source-long-throw.jpg",
+      "alt": "Admark point source long-throw full-range speaker on a tripod stand, with rear views of the amplifier panel",
+      "fit": "contain"
+    },
+    "tags": [
+      "outdoor",
+      "concert",
+      "church"
+    ],
+    "featured": false,
+    "inStock": true
+  },
+  {
+    "slug": "ev-tx2152",
+    "name": "Electro-Voice TX2152 Dual 15\" 2-Way Passive Full-Range Speakers",
+    "categorySlug": "sound-equipment",
+    "subcategorySlug": "full-range-speakers",
+    "availability": [
+      "hire"
+    ],
+    "dayRate": null,
+    "weekendRate": null,
+    "salePrice": null,
+    "summary": "Tour-grade dual 15\" passive tops with big output for live bands and events.",
+    "description": "The Electro-Voice Tour X TX2152 is a two-way passive full-range loudspeaker with twin 15\" woofers and a compression driver horn. Robust and loud, it's a proven workhorse for live music, events and outdoor shows. Supplied with amplification to suit.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "2-way passive full-range"
+      },
+      {
+        "label": "Low frequency",
+        "value": "2 × 15\""
+      },
+      {
+        "label": "High frequency",
+        "value": "Compression driver on horn"
+      }
+    ],
+    "includes": [
+      "Speaker cables",
+      "Amplification on request"
+    ],
+    "image": {
+      "src": "/images/equipment/ev-tx2152.jpg",
+      "alt": "Pair of Electro-Voice TX2152 dual 15-inch full-range loudspeakers",
+      "fit": "contain",
+      "background": "#f1f0ec"
+    },
+    "tags": [
+      "band",
+      "concert",
+      "outdoor"
+    ],
+    "featured": false,
+    "inStock": true
+  },
+  {
+    "slug": "peavey-qw4f",
+    "name": "Peavey QW4F Full-Range Loudspeakers",
+    "categorySlug": "sound-equipment",
+    "subcategorySlug": "full-range-speakers",
+    "availability": [
+      "hire"
+    ],
+    "dayRate": null,
+    "weekendRate": null,
+    "salePrice": null,
+    "summary": "Powerful Peavey Quadrawave full-range cabinets for bands and live events.",
+    "description": "Peavey QW4F full-range loudspeakers from the Quadrawave series: high-output passive cabinets built for live sound reinforcement in halls, clubs and outdoor events. Supplied with amplification to suit.",
+    "specs": [
+      {
+        "label": "Series",
+        "value": "Peavey Quadrawave (QW)"
+      },
+      {
+        "label": "Type",
+        "value": "Passive full-range"
+      }
+    ],
+    "includes": [
+      "Speaker cables",
+      "Amplification on request"
+    ],
+    "image": {
+      "src": "/images/equipment/peavey-qw4f.jpg",
+      "alt": "Peavey QW4F full-range loudspeaker, front view and rear connection panel",
+      "fit": "contain"
+    },
+    "tags": [
+      "band",
+      "concert",
+      "church"
+    ],
+    "featured": false,
+    "inStock": true
+  },
+  {
+    "slug": "rcf-art-745",
+    "name": "RCF ART 745 Active 2-Way Speakers",
+    "categorySlug": "sound-equipment",
+    "subcategorySlug": "full-range-speakers",
+    "availability": [
+      "hire"
+    ],
+    "dayRate": null,
+    "weekendRate": null,
+    "salePrice": null,
+    "summary": "Premium Italian 15\" active speakers: clear, loud and easy to set up.",
+    "description": "The RCF ART 745-A is a two-way active speaker with a 15\" woofer and a high-power compression driver. Superb vocal clarity for speeches, live bands and DJs, and self-powered so it plugs straight into a mixer.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "2-way active"
+      },
+      {
+        "label": "Low frequency",
+        "value": "15\""
+      },
+      {
+        "label": "High frequency",
+        "value": "Compression driver"
+      }
+    ],
+    "includes": [
+      "Tripod stands on request",
+      "Power and signal cables"
+    ],
+    "image": {
+      "src": "/images/equipment/rcf-art-745.jpg",
+      "alt": "Pair of RCF ART 745 active two-way speakers with their padded covers",
+      "fit": "contain"
+    },
+    "tags": [
+      "wedding",
+      "party",
+      "band",
+      "speeches"
+    ],
+    "featured": false,
+    "inStock": true
+  },
+  {
+    "slug": "mackie-srm450",
+    "name": "Mackie SRM450 Active Full-Range Speakers",
+    "categorySlug": "sound-equipment",
+    "subcategorySlug": "full-range-speakers",
+    "availability": [
+      "hire"
+    ],
+    "dayRate": null,
+    "weekendRate": null,
+    "salePrice": null,
+    "summary": "Reliable 12\" active PA speakers for parties, speeches and small bands.",
+    "description": "The Mackie SRM450 is a classic 12\" two-way active PA speaker. Compact, punchy and dependable, it's ideal on stands for parties, conferences and acoustic sets, or as a vocal wedge monitor.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "2-way active"
+      },
+      {
+        "label": "Low frequency",
+        "value": "12\""
+      },
+      {
+        "label": "High frequency",
+        "value": "1.4\" compression driver"
+      }
+    ],
+    "includes": [
+      "Tripod stands on request",
+      "Power and signal cables"
+    ],
+    "image": {
+      "src": "/images/equipment/mackie-srm450.jpg",
+      "alt": "Pair of Mackie SRM450 active speakers, with a rear view of the amplifier panel",
+      "fit": "contain"
+    },
+    "tags": [
+      "party",
+      "speeches",
+      "conference"
+    ],
+    "featured": false,
+    "inStock": true
+  },
+  {
+    "slug": "admark-21-sub",
+    "name": "Admark 21\" Subwoofers",
+    "categorySlug": "sound-equipment",
+    "subcategorySlug": "subwoofers",
+    "availability": [
+      "hire"
+    ],
+    "dayRate": null,
+    "weekendRate": null,
+    "salePrice": null,
+    "summary": "Huge 21\" subs for chest-thumping bass at concerts and dance events.",
+    "description": "Admark 21-inch subwoofers deliver serious low-end extension and output, ideal for concerts, club nights and outdoor events where bass impact matters.",
+    "specs": [
+      {
+        "label": "Driver",
+        "value": "21\""
+      }
+    ],
+    "includes": [
+      "Power and signal cables"
+    ],
+    "image": {
+      "src": "/images/equipment/admark-subwoofer.png",
+      "alt": "Admark 21-inch subwoofer, front and rear amplifier panel views",
+      "fit": "contain"
+    },
+    "tags": [
+      "concert",
+      "dj",
+      "bass"
+    ],
+    "featured": false,
+    "inStock": true
+  },
+  {
+    "slug": "admark-18-sub",
+    "name": "Admark 18\" Subwoofers",
+    "categorySlug": "sound-equipment",
+    "subcategorySlug": "subwoofers",
+    "availability": [
+      "hire"
+    ],
+    "dayRate": null,
+    "weekendRate": null,
+    "salePrice": null,
+    "summary": "Versatile 18\" subs to add weight to any speaker system.",
+    "description": "Admark 18-inch subwoofers add deep, controlled bass to any PA. A flexible choice for live bands, DJ sets and medium to large events.",
+    "specs": [
+      {
+        "label": "Driver",
+        "value": "18\""
+      }
+    ],
+    "includes": [
+      "Power and signal cables"
+    ],
+    "image": {
+      "src": "/images/equipment/admark-subwoofer.png",
+      "alt": "Admark 18-inch subwoofer, front and rear amplifier panel views",
+      "fit": "contain"
+    },
+    "tags": [
+      "band",
+      "dj",
+      "bass"
+    ],
+    "featured": false,
+    "inStock": true
+  },
+  {
+    "slug": "ev-tx1181",
+    "name": "Electro-Voice TX1181 18\" Subwoofers",
+    "categorySlug": "sound-equipment",
+    "subcategorySlug": "subwoofers",
+    "availability": [
+      "hire"
+    ],
+    "dayRate": null,
+    "weekendRate": null,
+    "salePrice": null,
+    "summary": "Tour-grade 18\" passive subs: the natural partner for the EV TX2152 tops.",
+    "description": "Electro-Voice Tour X 18-inch passive subwoofers with deep, tight low end. Pair them with our EV TX2152 full-range tops for a matched Tour X system. Supplied with amplification to suit.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Passive subwoofer"
+      },
+      {
+        "label": "Driver",
+        "value": "18\""
+      },
+      {
+        "label": "Pairs with",
+        "value": "EV TX2152"
+      }
+    ],
+    "includes": [
+      "Speaker cables",
+      "Amplification on request"
+    ],
+    "image": {
+      "src": "/images/equipment/ev-tx1181-subwoofers.jpg",
+      "alt": "Pair of Electro-Voice TX1181 18-inch subwoofers on castor boards"
+    },
+    "tags": [
+      "band",
+      "concert",
+      "bass"
+    ],
+    "featured": false,
+    "inStock": true
+  },
+  {
+    "slug": "martin-audio-x218-blackline",
+    "name": "Martin Audio Blackline X218 Twin 18\" Subwoofers",
+    "categorySlug": "sound-equipment",
+    "subcategorySlug": "subwoofers",
+    "availability": [
+      "hire"
+    ],
+    "dayRate": null,
+    "weekendRate": null,
+    "salePrice": null,
+    "summary": "Twin 18\" British-engineered subs with massive, articulate low end.",
+    "description": "The Martin Audio Blackline X218 is a high-output passive subwoofer loaded with two 18\" drivers. Built for touring and large events, it delivers powerful, controlled bass for concerts and dance floors. Supplied with amplification to suit.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Passive subwoofer"
+      },
+      {
+        "label": "Drivers",
+        "value": "2 × 18\""
+      },
+      {
+        "label": "Series",
+        "value": "Martin Audio Blackline"
+      }
+    ],
+    "includes": [
+      "Speaker cables",
+      "Amplification on request"
+    ],
+    "image": {
+      "src": "/images/equipment/martin-audio-x218-stack.jpg",
+      "alt": "Two Martin Audio Blackline X218 twin 18-inch subwoofers stacked",
+      "fit": "contain"
+    },
+    "tags": [
+      "concert",
+      "dj",
+      "bass"
+    ],
+    "featured": true,
+    "inStock": true
+  },
+  {
+    "slug": "yamaha-dxs18xlf",
+    "name": "Yamaha DXS18XLF 18\" Active Subwoofers",
+    "categorySlug": "sound-equipment",
+    "subcategorySlug": "subwoofers",
+    "availability": [
+      "hire"
+    ],
+    "dayRate": null,
+    "weekendRate": null,
+    "salePrice": null,
+    "summary": "Powerful, plug-and-play 18\" active subs from Yamaha.",
+    "description": "The Yamaha DXS18XLF is an 18-inch active subwoofer with built-in amplification and processing. Deep, tight bass that's quick to set up, ideal under active tops for bands, DJs and events.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Active subwoofer"
+      },
+      {
+        "label": "Driver",
+        "value": "18\""
+      }
+    ],
+    "includes": [
+      "Speaker pole on request",
+      "Power and signal cables"
+    ],
+    "image": {
+      "src": "/images/equipment/yamaha-dxs18xlf-stack.jpg",
+      "alt": "Two Yamaha DXS18XLF 18-inch active subwoofers stacked, with a rear view of the amplifier panel",
+      "fit": "contain"
+    },
+    "tags": [
+      "dj",
+      "band",
+      "bass"
+    ],
+    "featured": false,
+    "inStock": true
+  },
+  {
+    "slug": "admark-monitor-15",
+    "name": "Admark 15\" Active Stage Monitors",
+    "categorySlug": "sound-equipment",
+    "subcategorySlug": "stage-monitors",
+    "availability": [
+      "hire"
+    ],
+    "dayRate": null,
+    "weekendRate": null,
+    "salePrice": null,
+    "summary": "Loud, full-range 15\" wedges for drummers, bass players and big stages.",
+    "description": "Admark 15-inch active stage monitors give performers plenty of level and low end to hear themselves clearly on loud stages. Hire one per mix.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Active wedge monitor"
+      },
+      {
+        "label": "Driver",
+        "value": "15\""
+      }
+    ],
+    "includes": [
+      "Power and signal cables"
+    ],
+    "image": {
+      "src": "/images/equipment/admark-monitor-15.jpg",
+      "alt": "Admark 15-inch active stage monitor wedge, front and rear views",
+      "fit": "contain"
+    },
+    "tags": [
+      "band",
+      "church",
+      "monitor"
+    ],
+    "featured": false,
+    "inStock": true
+  },
+  {
+    "slug": "admark-monitor-12",
+    "name": "Admark 12\" Active Stage Monitors",
+    "categorySlug": "sound-equipment",
+    "subcategorySlug": "stage-monitors",
+    "availability": [
+      "hire"
+    ],
+    "dayRate": null,
+    "weekendRate": null,
+    "salePrice": null,
+    "summary": "Compact 12\" wedges for vocalists and instrumentalists.",
+    "description": "Admark 12-inch active stage monitors: low-profile wedges with clear vocal reproduction for singers, worship teams and instrumentalists. Hire one per mix.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Active wedge monitor"
+      },
+      {
+        "label": "Driver",
+        "value": "12\""
+      }
+    ],
+    "includes": [
+      "Power and signal cables"
+    ],
+    "image": {
+      "src": "/images/equipment/admark-monitor-15.jpg",
+      "alt": "Admark 12-inch active stage monitor wedge, front and rear views",
+      "fit": "contain"
+    },
+    "tags": [
+      "band",
+      "church",
+      "monitor"
+    ],
+    "featured": false,
+    "inStock": true
+  },
+  {
+    "slug": "behringer-wing",
+    "name": "Behringer WING Digital Mixing Console (Black)",
+    "categorySlug": "sound-equipment",
+    "subcategorySlug": "digital-mixers",
+    "availability": [
+      "hire"
+    ],
+    "dayRate": null,
+    "weekendRate": null,
+    "salePrice": null,
+    "summary": "Flagship 48-channel digital desk for concerts, churches and festivals.",
+    "description": "The Behringer WING (Black edition) is a full-size 48-channel stereo digital mixing console with a large touchscreen, motorised faders and powerful onboard effects and processing. Ideal for complex live shows, worship and multitrack recording.",
+    "specs": [
+      {
+        "label": "Channels",
+        "value": "48 stereo input channels"
+      },
+      {
+        "label": "Buses",
+        "value": "28 mix buses"
+      },
+      {
+        "label": "Control",
+        "value": "Touchscreen + motorised faders"
+      }
+    ],
+    "includes": [
+      "Power cable",
+      "Stage box and multicore on request",
+      "Touring flight case"
+    ],
+    "image": {
+      "src": "/images/equipment/behringer-wing.jpg",
+      "alt": "Behringer WING Black digital mixing console with its touring flight case",
+      "fit": "contain"
+    },
+    "tags": [
+      "concert",
+      "church",
+      "festival"
+    ],
+    "featured": true,
+    "inStock": true
+  },
+  {
+    "slug": "behringer-wing-compact",
+    "name": "Behringer WING Compact Digital Mixing Console",
+    "categorySlug": "sound-equipment",
+    "subcategorySlug": "digital-mixers",
+    "availability": [
+      "hire"
+    ],
+    "dayRate": null,
+    "weekendRate": null,
+    "salePrice": null,
+    "summary": "All the power of the WING in a smaller, easier-to-place footprint.",
+    "description": "The Behringer WING Compact uses the same 48-channel engine as the full WING in a smaller frame, perfect where front-of-house space is tight but you still need full processing, effects and routing.",
+    "specs": [
+      {
+        "label": "Channels",
+        "value": "48 stereo input channels"
+      },
+      {
+        "label": "Buses",
+        "value": "28 mix buses"
+      },
+      {
+        "label": "Format",
+        "value": "Compact frame"
+      }
+    ],
+    "includes": [
+      "Power cable",
+      "Stage box and multicore on request",
+      "Touring flight case"
+    ],
+    "image": {
+      "src": "/images/equipment/behringer-wing-compact.jpg",
+      "alt": "Behringer WING Compact digital mixing console with touchscreen and wooden armrest",
+      "fit": "contain"
+    },
+    "tags": [
+      "band",
+      "church",
+      "conference"
+    ],
+    "featured": false,
+    "inStock": true
+  },
+  {
+    "slug": "behringer-x32",
+    "name": "Behringer X32 Digital Mixing Console",
+    "categorySlug": "sound-equipment",
+    "subcategorySlug": "digital-mixers",
+    "availability": [
+      "hire"
+    ],
+    "dayRate": null,
+    "weekendRate": null,
+    "salePrice": null,
+    "summary": "The industry-standard 32-channel digital desk engineers know and love.",
+    "description": "The Behringer X32 is a full-size 32-channel digital mixer with Midas-designed preamps, 25 motorised faders and built-in effects. Familiar to most engineers and perfect for bands, churches and corporate events.",
+    "specs": [
+      {
+        "label": "Channels",
+        "value": "32 input channels"
+      },
+      {
+        "label": "Buses",
+        "value": "16 mix buses"
+      },
+      {
+        "label": "Faders",
+        "value": "25 motorised"
+      }
+    ],
+    "includes": [
+      "Power cable",
+      "Stage box and multicore on request",
+      "Touring flight case"
+    ],
+    "image": {
+      "src": "/images/equipment/behringer-x32.jpg",
+      "alt": "Behringer X32 digital mixing console in its touring flight case",
+      "fit": "contain"
+    },
+    "tags": [
+      "band",
+      "church",
+      "corporate"
+    ],
+    "featured": false,
+    "inStock": true
+  },
+  {
+    "slug": "allen-heath-zed-fx16",
+    "name": "Allen & Heath ZED-16FX Analogue Mixer",
+    "categorySlug": "sound-equipment",
+    "subcategorySlug": "analogue-mixers",
+    "availability": [
+      "hire"
+    ],
+    "dayRate": null,
+    "weekendRate": null,
+    "salePrice": null,
+    "summary": "Simple, great-sounding analogue mixer with built-in effects and USB.",
+    "description": "The Allen & Heath ZED-16FX is a compact analogue mixer with quality mic preamps, onboard effects and USB audio. Easy for anyone to use: ideal for small bands, speeches and DJ setups.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Analogue mixer"
+      },
+      {
+        "label": "Effects",
+        "value": "Built-in FX"
+      },
+      {
+        "label": "Connectivity",
+        "value": "USB audio"
+      }
+    ],
+    "includes": [
+      "Power supply",
+      "Signal cables",
+      "Flight case"
+    ],
+    "image": {
+      "src": "/images/equipment/allen-heath-zed-16fx.jpg",
+      "alt": "Allen & Heath ZED-16FX analogue mixer, top view and angled view in its flight case",
+      "fit": "contain"
+    },
+    "tags": [
+      "band",
+      "speeches",
+      "party"
+    ],
+    "featured": false,
+    "inStock": true
+  },
+  {
+    "slug": "allen-heath-mixwizard-wz4",
+    "name": "Allen & Heath MixWizard WZ4 Analogue Mixer",
+    "categorySlug": "sound-equipment",
+    "subcategorySlug": "analogue-mixers",
+    "availability": [
+      "hire"
+    ],
+    "dayRate": null,
+    "weekendRate": null,
+    "salePrice": null,
+    "summary": "Rack-mountable analogue workhorse, great as a FOH or monitor desk.",
+    "description": "The Allen & Heath MixWizard WZ4 is a rugged, rack-mountable analogue mixer with classic A&H sound, plenty of aux sends and flexible routing. A dependable choice for front-of-house or monitor mixing.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Analogue mixer"
+      },
+      {
+        "label": "Format",
+        "value": "Rack-mountable"
+      }
+    ],
+    "includes": [
+      "Power cable",
+      "Signal cables",
+      "Tilting rack-mount case"
+    ],
+    "image": {
+      "src": "/images/equipment/allen-heath-mixwizard-wz4.jpg",
+      "alt": "Allen & Heath MixWizard analogue mixer mounted in a tilting rack case",
+      "fit": "contain"
+    },
+    "tags": [
+      "band",
+      "church",
+      "monitor"
+    ],
+    "featured": false,
+    "inStock": true
+  },
+  {
+    "slug": "yamaha-custom-acoustic-drum-kit",
+    "name": "Yamaha Custom Acoustic Drum Kit",
+    "categorySlug": "musical-instruments",
+    "subcategorySlug": "drums-percussion",
+    "availability": [
+      "hire"
+    ],
+    "dayRate": null,
+    "weekendRate": null,
+    "salePrice": null,
+    "summary": "Professional Yamaha acoustic kit, gig-ready with hardware.",
+    "description": "A professional Yamaha custom acoustic drum kit with a warm, punchy tone that records and mics up beautifully. Ideal for live bands, worship and studio sessions.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Acoustic drum kit"
+      },
+      {
+        "label": "Brand",
+        "value": "Yamaha"
+      }
+    ],
+    "includes": [
+      "Hardware and stands",
+      "Drum stool"
+    ],
+    "image": {
+      "src": "/images/equipment/yamaha-drum-kit.jpg",
+      "alt": "Yamaha five-piece acoustic drum kit in black with cymbals and hardware",
+      "position": "center 20%"
+    },
+    "tags": [
+      "band",
+      "church",
+      "studio"
+    ],
+    "featured": true,
+    "inStock": true
+  },
+  {
+    "slug": "roland-td8-electronic-drum-kit",
+    "name": "Roland TD-8 V-Drums Electronic Drum Kit",
+    "categorySlug": "musical-instruments",
+    "subcategorySlug": "drums-percussion",
+    "availability": [
+      "hire"
+    ],
+    "dayRate": null,
+    "weekendRate": null,
+    "salePrice": null,
+    "summary": "Quiet, controlled Roland V-Drums: perfect for small stages and worship.",
+    "description": "The Roland TD-8 V-Drums electronic kit gives drummers realistic feel and sounds at a volume you control. Great for low-noise venues, worship teams and in-ear monitored stages.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Electronic drum kit"
+      },
+      {
+        "label": "Module",
+        "value": "Roland TD-8"
+      }
+    ],
+    "includes": [
+      "Rack and pads",
+      "Drum stool",
+      "Power and signal cables"
+    ],
+    "image": {
+      "src": "/images/equipment/roland-td8.jpg",
+      "alt": "Roland TD-8 V-Drums electronic drum kit with sound module, mesh pads, cymbals, kick pedal and hi-hat controller",
+      "fit": "contain",
+      "background": "#c6bfb4"
+    },
+    "tags": [
+      "church",
+      "band",
+      "low volume"
+    ],
+    "featured": false,
+    "inStock": true
+  },
+  {
+    "slug": "yamaha-motif-xs7",
+    "name": "Yamaha Motif XS7 76-Key Synthesizer Workstation",
+    "categorySlug": "musical-instruments",
+    "subcategorySlug": "keyboards",
+    "availability": [
+      "hire"
+    ],
+    "dayRate": null,
+    "weekendRate": null,
+    "salePrice": null,
+    "summary": "Flagship 76-key Yamaha workstation with huge sound library.",
+    "description": "The Yamaha Motif XS7 is a professional 76-key synthesizer workstation with superb pianos, strings, organs and synths. A favourite for worship leaders, session players and live bands.",
+    "specs": [
+      {
+        "label": "Keys",
+        "value": "76"
+      },
+      {
+        "label": "Type",
+        "value": "Synthesizer workstation"
+      }
+    ],
+    "includes": [
+      "Keyboard stand",
+      "Sustain pedal",
+      "Power and signal cables"
+    ],
+    "image": {
+      "src": "/images/equipment/yamaha-motif-xs7.jpg",
+      "alt": "Yamaha Motif XS7 76-key synthesizer workstation on a keyboard stand",
+      "fit": "contain",
+      "background": "linear-gradient(180deg, #a4613a 0%, #6b3a20 55%, #2a1407 100%)"
+    },
+    "tags": [
+      "band",
+      "church",
+      "keys"
+    ],
+    "featured": true,
+    "inStock": true
+  },
+  {
+    "slug": "yamaha-psr-sx900",
+    "name": "Yamaha PSR-SX900 61-Key Arranger Workstation",
+    "categorySlug": "musical-instruments",
+    "subcategorySlug": "keyboards",
+    "availability": [
+      "hire"
+    ],
+    "dayRate": null,
+    "weekendRate": null,
+    "salePrice": null,
+    "summary": "Yamaha's flagship-class arranger keyboard with built-in speakers, styles and a colour touchscreen.",
+    "description": "The Yamaha PSR-SX900 is a 61-key arranger workstation packed with realistic voices, auto-accompaniment styles and a colour touchscreen. Its built-in speakers make it ideal for solo performers, worship and small functions, and it also connects straight to the PA for bigger events.",
+    "specs": [
+      {
+        "label": "Keys",
+        "value": "61, touch-sensitive"
+      },
+      {
+        "label": "Type",
+        "value": "Arranger workstation"
+      },
+      {
+        "label": "Speakers",
+        "value": "Built-in stereo speakers"
+      },
+      {
+        "label": "Display",
+        "value": "Colour touchscreen"
+      }
+    ],
+    "includes": [
+      "Keyboard stand",
+      "Sustain pedal",
+      "Music rest",
+      "Power and audio cables"
+    ],
+    "image": {
+      "src": "/images/equipment/yamaha-psr-sx900.jpg",
+      "alt": "Yamaha PSR-SX900 61-key arranger workstation with music rest and colour touchscreen",
+      "fit": "contain"
+    },
+    "tags": [
+      "solo performer",
+      "church",
+      "party",
+      "keys"
+    ],
+    "featured": false,
+    "inStock": true
+  },
+  {
+    "slug": "peavey-tnt-bass-combo",
+    "name": "Peavey TNT 115 Bass Combo Amplifier",
+    "categorySlug": "musical-instruments",
+    "subcategorySlug": "instrument-amps",
+    "availability": [
+      "hire"
+    ],
+    "dayRate": null,
+    "weekendRate": null,
+    "salePrice": null,
+    "summary": "Classic, powerful 15\" Peavey bass combo for gigs and rehearsals.",
+    "description": "The Peavey TNT bass combo is a road-proven amp with a 15\" speaker and plenty of power for small to medium stages. A DI output makes it easy to feed the front-of-house desk.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "Bass combo amplifier"
+      },
+      {
+        "label": "Speaker",
+        "value": "15\""
+      }
+    ],
+    "includes": [
+      "Instrument cable",
+      "Power cable"
+    ],
+    "image": {
+      "src": "/images/equipment/peavey-tnt-115.jpg",
+      "alt": "Peavey TNT 115 bass combo amplifier, front view with 15-inch speaker and control panel",
+      "fit": "contain"
+    },
+    "tags": [
+      "band",
+      "bass",
+      "rehearsal"
+    ],
+    "featured": false,
+    "inStock": true
+  },
+  {
+    "slug": "led-beam-moving-head-300w",
+    "name": "300W LED Beam Moving Head with LED Ring",
+    "categorySlug": "lighting-effects",
+    "subcategorySlug": "moving-heads",
+    "availability": [
+      "hire"
+    ],
+    "dayRate": null,
+    "weekendRate": null,
+    "salePrice": null,
+    "summary": "Punchy, razor-sharp beam moving heads with an eye-catching LED ring for concerts, churches and dance floors.",
+    "description": "Powerful 300W LED beam moving heads that throw tight, bright beams across the room, with a colour LED ring around the head for extra visual impact. Fully DMX-controllable for programmed shows or sound-active effects. We have 4 units, available singly, in pairs or as a full set of 4.",
+    "specs": [
+      {
+        "label": "Light source",
+        "value": "300W LED"
+      },
+      {
+        "label": "Effect",
+        "value": "Beam with LED ring/strip"
+      },
+      {
+        "label": "Control",
+        "value": "DMX"
+      },
+      {
+        "label": "Units available",
+        "value": "4"
+      }
+    ],
+    "includes": [
+      "2-in-1 flight case (per pair)",
+      "Power and DMX cables"
+    ],
+    "image": {
+      "src": "/images/equipment/led-beam-moving-head-300w.jpg",
+      "alt": "Two 300W LED beam moving heads with glowing LED rings projecting crossing beams, with examples of beam colours"
+    },
+    "tags": [
+      "concert",
+      "church",
+      "party",
+      "wedding"
+    ],
+    "featured": true,
+    "inStock": true
+  },
+  {
+    "slug": "led-par-54x3w-rgbw",
+    "name": "54 × 3W RGBW LED Par Cans (Waterproof)",
+    "categorySlug": "lighting-effects",
+    "subcategorySlug": "led-lighting",
+    "availability": [
+      "hire"
+    ],
+    "dayRate": null,
+    "weekendRate": null,
+    "salePrice": null,
+    "summary": "Bright RGBW wash lights, waterproof for outdoor events, with millions of colour mixes.",
+    "description": "LED par cans fitted with 54 × 3W RGBW LEDs for rich, even colour wash on stages, walls and dance floors. Waterproof housing means they're ready for outdoor events and marquees. Use them as uplighters, stage wash or colour chases from a DMX controller. We have 8 units, available individually or as a set of 8.",
+    "specs": [
+      {
+        "label": "LEDs",
+        "value": "54 × 3W RGBW"
+      },
+      {
+        "label": "Housing",
+        "value": "Waterproof, outdoor-ready"
+      },
+      {
+        "label": "Control",
+        "value": "DMX, auto and sound-active"
+      },
+      {
+        "label": "Units available",
+        "value": "8"
+      }
+    ],
+    "includes": [
+      "8-in-1 flight case",
+      "Power and DMX cables"
+    ],
+    "image": {
+      "src": "/images/equipment/led-par-54x3w-rgbw.jpg",
+      "alt": "54 × 3W RGBW LED par can shown in six different colour mixes",
+      "fit": "contain",
+      "background": "#dcdbda"
+    },
+    "tags": [
+      "wedding",
+      "outdoor",
+      "stage",
+      "uplighting"
+    ],
+    "featured": false,
+    "inStock": true
+  },
+  {
+    "slug": "dmx-1024-lighting-controller",
+    "name": "DMX 1024 Lighting Controller",
+    "categorySlug": "lighting-effects",
+    "subcategorySlug": "lighting-control",
+    "availability": [
+      "hire"
+    ],
+    "dayRate": null,
+    "weekendRate": null,
+    "salePrice": null,
+    "summary": "Professional DMX lighting console to program and run moving heads, pars and effects.",
+    "description": "A DMX 1024 lighting desk for programming and running full light shows: control our moving heads and par cans from one console, with scenes, chases and live manual control. Pair it with one of our lighting technicians if you'd like the show run for you.",
+    "specs": [
+      {
+        "label": "Type",
+        "value": "DMX lighting console"
+      },
+      {
+        "label": "DMX channels",
+        "value": "1024"
+      }
+    ],
+    "includes": [
+      "Power supply",
+      "DMX cable"
+    ],
+    "image": {
+      "src": "/images/equipment/dmx-1024-controller.jpg",
+      "alt": "DMX 1024 moving light controller in an open flight case",
+      "fit": "contain"
+    },
+    "tags": [
+      "concert",
+      "church",
+      "stage"
+    ],
+    "featured": false,
+    "inStock": true
+  },
+  {
+    "slug": "qsc-rmx-5050",
+    "name": "QSC RMX 5050 Power Amplifier",
+    "categorySlug": "sound-equipment",
+    "subcategorySlug": "power-amplifiers",
+    "availability": [
+      "hire"
+    ],
+    "dayRate": null,
+    "weekendRate": null,
+    "salePrice": null,
+    "summary": "High-power two-channel amp for big subwoofers and large PA systems.",
+    "description": "The QSC RMX 5050 is a heavy-duty two-channel amplifier built for serious low end. It delivers up to 1,800 watts per channel into 4 ohms, or 5,000 watts bridged, making it ideal for driving large passive subwoofers at concerts, festivals and big events.",
+    "specs": [
+      {
+        "label": "Channels",
+        "value": "2 (stereo, parallel or bridged mono)"
+      },
+      {
+        "label": "Power at 8 Ω",
+        "value": "1,100 W per channel"
+      },
+      {
+        "label": "Power at 4 Ω",
+        "value": "1,800 W per channel"
+      },
+      {
+        "label": "Power at 2 Ω",
+        "value": "2,500 W per channel"
+      },
+      {
+        "label": "Bridged mono",
+        "value": "3,600 W at 8 Ω · 5,000 W at 4 Ω"
+      },
+      {
+        "label": "Size",
+        "value": "3U rack mount"
+      }
+    ],
+    "includes": [
+      "Power cable",
+      "Speaker cables on request"
+    ],
+    "image": {
+      "src": "/images/equipment/qsc-rmx-5050.jpg",
+      "alt": "QSC RMX 5050 power amplifier, front panel",
+      "fit": "contain"
+    },
+    "tags": [
+      "subwoofer",
+      "concert",
+      "festival",
+      "amplifier"
+    ],
+    "featured": false,
+    "inStock": true
+  },
+  {
+    "slug": "qsc-rmx-2450",
+    "name": "QSC RMX 2450 Power Amplifier",
+    "categorySlug": "sound-equipment",
+    "subcategorySlug": "power-amplifiers",
+    "availability": [
+      "hire"
+    ],
+    "dayRate": null,
+    "weekendRate": null,
+    "salePrice": null,
+    "summary": "Dependable mid-power amp for passive tops and monitors.",
+    "description": "The QSC RMX 2450 is a road-proven two-channel amplifier with 750 watts per channel into 4 ohms. A great match for passive full-range speakers and stage monitors at weddings, church services and corporate events.",
+    "specs": [
+      {
+        "label": "Channels",
+        "value": "2 (stereo, parallel or bridged mono)"
+      },
+      {
+        "label": "Power at 8 Ω",
+        "value": "500 W per channel"
+      },
+      {
+        "label": "Power at 4 Ω",
+        "value": "750 W per channel"
+      },
+      {
+        "label": "Power at 2 Ω",
+        "value": "1,200 W per channel"
+      },
+      {
+        "label": "Bridged mono",
+        "value": "1,500 W at 8 Ω · 2,400 W at 4 Ω"
+      },
+      {
+        "label": "Size",
+        "value": "2U rack mount"
+      }
+    ],
+    "includes": [
+      "Power cable",
+      "Speaker cables on request"
+    ],
+    "image": {
+      "src": "/images/equipment/qsc-rmx-2450.jpg",
+      "alt": "QSC RMX 2450 power amplifier, front panel",
+      "fit": "contain"
+    },
+    "tags": [
+      "wedding",
+      "church",
+      "monitors",
+      "amplifier"
+    ],
+    "featured": false,
+    "inStock": true
+  },
+  {
+    "slug": "crown-xti-6002",
+    "name": "Crown XTi 6002 Power Amplifier",
+    "categorySlug": "sound-equipment",
+    "subcategorySlug": "power-amplifiers",
+    "availability": [
+      "hire"
+    ],
+    "dayRate": null,
+    "weekendRate": null,
+    "salePrice": null,
+    "summary": "Powerful DSP amp with built-in speaker processing — ideal for subs.",
+    "description": "The Crown XTi 6002 combines 2,100 watts per channel into 4 ohms with built-in DSP for crossovers, EQ and speaker protection, so one amplifier can run and tune a complete passive system. A lightweight, efficient choice for large rooms and outdoor events.",
+    "specs": [
+      {
+        "label": "Channels",
+        "value": "2 (stereo or bridged mono)"
+      },
+      {
+        "label": "Power at 8 Ω",
+        "value": "1,200 W per channel"
+      },
+      {
+        "label": "Power at 4 Ω",
+        "value": "2,100 W per channel"
+      },
+      {
+        "label": "Power at 2 Ω",
+        "value": "3,000 W per channel"
+      },
+      {
+        "label": "Bridged mono",
+        "value": "4,200 W at 8 Ω · 6,000 W at 4 Ω"
+      },
+      {
+        "label": "Processing",
+        "value": "Built-in DSP: crossover, EQ, limiter"
+      },
+      {
+        "label": "Size",
+        "value": "2U rack mount"
+      }
+    ],
+    "includes": [
+      "Power cable",
+      "Speaker cables on request"
+    ],
+    "image": {
+      "src": "/images/equipment/crown-xti-6002.jpg",
+      "alt": "Crown XTi 6002 power amplifier with DSP, front panel",
+      "fit": "contain"
+    },
+    "tags": [
+      "subwoofer",
+      "concert",
+      "dsp",
+      "amplifier"
+    ],
+    "featured": false,
+    "inStock": true
+  },
+  {
+    "slug": "crown-xti-4000",
+    "name": "Crown XTi 4000 Power Amplifier",
+    "categorySlug": "sound-equipment",
+    "subcategorySlug": "power-amplifiers",
+    "availability": [
+      "hire"
+    ],
+    "dayRate": null,
+    "weekendRate": null,
+    "salePrice": null,
+    "summary": "Versatile DSP amp for passive speakers, monitors and smaller subs.",
+    "description": "The Crown XTi 4000 delivers 1,200 watts per channel into 4 ohms with built-in DSP for crossovers, EQ and limiting. Compact and efficient, it's a flexible all-rounder for function rooms, churches and mid-sized events.",
+    "specs": [
+      {
+        "label": "Channels",
+        "value": "2 (stereo or bridged mono)"
+      },
+      {
+        "label": "Power at 8 Ω",
+        "value": "650 W per channel"
+      },
+      {
+        "label": "Power at 4 Ω",
+        "value": "1,200 W per channel"
+      },
+      {
+        "label": "Power at 2 Ω",
+        "value": "1,600 W per channel"
+      },
+      {
+        "label": "Bridged mono",
+        "value": "2,400 W at 8 Ω · 3,200 W at 4 Ω"
+      },
+      {
+        "label": "Processing",
+        "value": "Built-in DSP: crossover, EQ, limiter"
+      },
+      {
+        "label": "Size",
+        "value": "2U rack mount"
+      }
+    ],
+    "includes": [
+      "Power cable",
+      "Speaker cables on request"
+    ],
+    "image": {
+      "src": "/images/equipment/crown-xti-4000.jpg",
+      "alt": "Crown XTi 4000 power amplifier with DSP, front panel",
+      "fit": "contain"
+    },
+    "tags": [
+      "wedding",
+      "church",
+      "dsp",
+      "amplifier"
+    ],
+    "featured": false,
+    "inStock": true
+  }
+]

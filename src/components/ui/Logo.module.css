@@ -1,0 +1,83 @@
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  text-decoration: none;
+  min-height: 44px;
+}
+
+.mark {
+  display: block;
+  width: 56px;
+  height: 56px;
+  flex-shrink: 0;
+  border-radius: 8px;
+  object-fit: contain;
+}
+
+.words {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.05;
+}
+
+.name {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.12rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  font-stretch: 112%;
+  white-space: nowrap;
+}
+
+.sub {
+  margin-top: 3px;
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold-500);
+  white-space: nowrap;
+}
+
+.light {
+  color: var(--white);
+}
+
+.dark {
+  color: var(--navy-900);
+}
+
+.dark .sub {
+  color: var(--gold-600);
+}
+
+@media (max-width: 359px) {
+  .sub {
+    display: none;
+  }
+}
+
+/* Phones: a smaller crest and name so the header never runs off the screen */
+@media (max-width: 480px) {
+  .logo {
+    gap: 0.5rem;
+    min-width: 0;
+  }
+  .mark {
+    width: 44px;
+    height: 44px;
+  }
+  .words {
+    min-width: 0;
+  }
+  .name {
+    font-size: 0.98rem;
+    font-stretch: 100%;
+  }
+  .sub {
+    font-size: 0.56rem;
+    letter-spacing: 0.12em;
+  }
+}

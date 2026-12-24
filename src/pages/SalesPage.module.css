@@ -1,0 +1,19 @@
+.promises {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1.5rem;
+  margin-top: 1.5rem;
+  font-weight: 700;
+  color: #dfe5ef;
+}
+
+.promises li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.promises svg {
+  color: var(--gold-400);
+}

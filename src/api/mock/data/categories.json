@@ -1,0 +1,119 @@
+[
+  {
+    "slug": "sound-equipment",
+    "name": "Sound Equipment",
+    "icon": "speaker",
+    "summary": "Line arrays, full-range speakers, subwoofers, stage monitors and mixing desks.",
+    "description": "Everything you need to be heard clearly — from a compact speaker pair for speeches to a full line array system for a concert. Every system can be dry hired or delivered, set up and run by our engineers.",
+    "image": {
+      "src": null,
+      "alt": "Sound equipment"
+    },
+    "subcategories": [
+      {
+        "slug": "line-arrays",
+        "name": "Line Array Systems"
+      },
+      {
+        "slug": "full-range-speakers",
+        "name": "Full-Range Speakers"
+      },
+      {
+        "slug": "subwoofers",
+        "name": "Subwoofers"
+      },
+      {
+        "slug": "stage-monitors",
+        "name": "Stage Monitors"
+      },
+      {
+        "slug": "digital-mixers",
+        "name": "Digital Mixing Desks"
+      },
+      {
+        "slug": "analogue-mixers",
+        "name": "Analogue Mixing Desks"
+      },
+      {
+        "slug": "power-amplifiers",
+        "name": "Power Amplifiers",
+        "layout": "table",
+        "columns": [
+          {
+            "spec": "Power at 8 Ω",
+            "label": "8 Ω per channel"
+          },
+          {
+            "spec": "Power at 4 Ω",
+            "label": "4 Ω per channel"
+          },
+          {
+            "spec": "Power at 2 Ω",
+            "label": "2 Ω per channel"
+          },
+          {
+            "spec": "Bridged mono",
+            "label": "Bridged mono"
+          },
+          {
+            "spec": "Processing",
+            "label": "Built-in DSP"
+          }
+        ]
+      }
+    ],
+    "productCount": 0
+  },
+  {
+    "slug": "musical-instruments",
+    "name": "Musical Instruments",
+    "icon": "piano",
+    "summary": "Drum kits, keyboards and synthesizers, and bass amplification.",
+    "description": "Gig-ready instruments and backline for bands, worship teams, recordings and rehearsals. Fly in and play — we can have the stage set before you arrive.",
+    "image": {
+      "src": null,
+      "alt": "Musical instruments"
+    },
+    "subcategories": [
+      {
+        "slug": "drums-percussion",
+        "name": "Drum Kits"
+      },
+      {
+        "slug": "keyboards",
+        "name": "Keyboards & Synthesizers"
+      },
+      {
+        "slug": "instrument-amps",
+        "name": "Bass Amplifiers"
+      }
+    ],
+    "productCount": 0
+  },
+  {
+    "slug": "lighting-effects",
+    "name": "Lighting & Effects",
+    "icon": "lightbulb",
+    "summary": "Moving head beams, LED par cans and DMX lighting control.",
+    "description": "Bring the stage and dance floor to life with 300W beam moving heads, waterproof RGBW LED par cans for wash and uplighting, and a DMX console to run the show. Every fixture can be dry hired or set up and operated by our technicians.",
+    "image": {
+      "src": null,
+      "alt": "Stage lighting"
+    },
+    "subcategories": [
+      {
+        "slug": "moving-heads",
+        "name": "Moving Head Beams"
+      },
+      {
+        "slug": "led-lighting",
+        "name": "LED Par Cans & Wash"
+      },
+      {
+        "slug": "lighting-control",
+        "name": "Lighting Control"
+      }
+    ],
+    "productCount": 0
+  }
+]

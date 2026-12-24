@@ -1,0 +1,61 @@
+.media {
+  position: relative;
+  width: 100%;
+  height: 0;
+  overflow: hidden;
+  background: var(--navy-850);
+}
+
+.media img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ph {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  color: var(--gold-400);
+  background:
+    radial-gradient(120% 90% at 50% 110%, rgba(212, 162, 58, 0.28) 0%, transparent 55%),
+    radial-gradient(80% 60% at 50% 0%, rgba(77, 107, 170, 0.35) 0%, transparent 70%),
+    linear-gradient(180deg, var(--navy-800), var(--navy-950));
+}
+
+.ph svg {
+  position: relative;
+}
+
+/* Speaker-cone rings behind the icon */
+.rings {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 150px;
+  height: 150px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  border: 1px solid rgba(240, 207, 134, 0.22);
+  box-shadow:
+    0 0 0 18px rgba(240, 207, 134, 0.05),
+    0 0 0 36px rgba(240, 207, 134, 0.035),
+    inset 0 0 0 22px rgba(240, 207, 134, 0.05);
+}
+
+.phLabel {
+  position: relative;
+  max-width: 85%;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.7);
+}

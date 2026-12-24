@@ -1,0 +1,146 @@
+.section {
+  padding-block: var(--section-y);
+  position: relative;
+}
+
+.paper {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.white {
+  background: var(--white);
+  color: var(--ink);
+}
+
+.dark {
+  background: var(--navy-900);
+  color: var(--white);
+}
+
+.darker {
+  background: var(--navy-950);
+  color: var(--white);
+}
+
+.narrow {
+  max-width: calc(820px + var(--gutter) * 2);
+}
+
+.heading {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  margin-bottom: clamp(2rem, 1.5rem + 2vw, 3.25rem);
+}
+
+.headingText {
+  max-width: 46rem;
+}
+
+.center {
+  align-items: center;
+  text-align: center;
+}
+
+.center .headingText {
+  margin-inline: auto;
+}
+
+.withAction {
+  justify-content: space-between;
+}
+
+@media (min-width: 768px) {
+  .withAction {
+    flex-direction: row;
+    align-items: flex-end;
+  }
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 0.9rem;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold-600);
+}
+
+.dark .eyebrow,
+.darker .eyebrow {
+  color: var(--gold-400);
+}
+
+/* Little VU-meter motif used on every eyebrow */
+.meter {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 2px;
+  height: 14px;
+}
+
+.meter i {
+  display: block;
+  width: 3px;
+  background: currentColor;
+  border-radius: 1px;
+  animation: meter 1.6s ease-in-out infinite;
+}
+
+.meter i:nth-child(1) {
+  height: 40%;
+}
+.meter i:nth-child(2) {
+  height: 100%;
+  animation-delay: -0.4s;
+}
+.meter i:nth-child(3) {
+  height: 65%;
+  animation-delay: -0.8s;
+}
+.meter i:nth-child(4) {
+  height: 85%;
+  animation-delay: -1.2s;
+}
+
+@keyframes meter {
+  0%,
+  100% {
+    transform: scaleY(1);
+  }
+  50% {
+    transform: scaleY(0.45);
+  }
+}
+
+.meter i {
+  transform-origin: bottom;
+}
+
+.title {
+  font-size: var(--step-4);
+}
+
+.subtitle {
+  margin-top: 1rem;
+  font-size: var(--step-1);
+  color: var(--muted);
+  max-width: 40rem;
+}
+
+.center .subtitle {
+  margin-inline: auto;
+}
+
+.dark .subtitle,
+.darker .subtitle {
+  color: var(--muted-on-dark);
+}
+
+.action {
+  flex-shrink: 0;
+}
