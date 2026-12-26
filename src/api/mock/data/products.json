@@ -1,7 +1,7 @@
 [
   {
     "slug": "admark-dual-8-line-array",
-    "name": "Admark L3A 3-Way Dual 8\" Active Line Array Speakers",
+    "name": "Admark 3-Way Dual 8\" Active Line Array Speakers",
     "categorySlug": "sound-equipment",
     "subcategorySlug": "line-arrays",
     "availability": [
@@ -10,8 +10,8 @@
     "dayRate": null,
     "weekendRate": null,
     "salePrice": null,
-    "summary": "Admark L3A three-way active line array: shown as a stack of 4 tops on 2 subs.",
-    "description": "The Admark L3A is a three-way active line array system with twin 8\" low-frequency drivers. Fly them or ground-stack them for even, long-throw coverage across large audiences, and pair with our Admark dual 15\" line array subwoofers for a complete system.",
+    "summary": "Admark three-way active line array: shown as a stack of 4 tops on 2 subs.",
+    "description": "The Admark is a three-way active line array system with twin 8\" low-frequency drivers. Fly them or ground-stack them for even, long-throw coverage across large audiences, and pair with our Admark dual 15\" line array subwoofers for a complete system.",
     "specs": [
       {
         "label": "Type",
@@ -32,7 +32,7 @@
     ],
     "image": {
       "src": "/images/equipment/admark-line-array-dual-8.jpg",
-      "alt": "Admark L3A line array system: four dual 8-inch tops stacked on two dual 15-inch subwoofers",
+      "alt": "Admark line array system: four dual 8-inch tops stacked on two dual 15-inch subwoofers",
       "fit": "contain"
     },
     "tags": [
