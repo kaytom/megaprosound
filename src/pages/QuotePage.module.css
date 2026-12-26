@@ -1,125 +1,162 @@
-.list {
-  padding: 1.4rem;
-  background: var(--navy-900);
-  color: var(--white);
-  border-radius: var(--radius-lg);
+.about {
+  max-width: 760px;
+  margin: 0 auto var(--space-5);
+  padding: 0.85rem 1.1rem;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--gold-500);
+  border-radius: var(--radius);
+  color: var(--ink-2);
 }
 
-/* On phones show the list above the form */
-@media (max-width: 959px) {
-  .list {
-    order: -1;
+.about strong {
+  color: var(--navy-900);
+}
+
+/* ─── Email and phone cards ──────────────────────────────────────────────── */
+.cards {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-4);
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+@media (min-width: 640px) {
+  .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-5);
   }
 }
 
-.listHead {
+.card {
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  padding-bottom: 1rem;
-  border-bottom: 1px solid var(--line-dark);
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.35rem;
+  padding: clamp(1.4rem, 1rem + 2vw, 2.2rem);
+  background: var(--navy-900);
+  color: var(--white);
+  border-radius: var(--radius-lg);
+  border-top: 4px solid var(--gold-500);
+  box-shadow: var(--shadow-lg);
+  text-decoration: none;
+  transition: transform 0.25s var(--ease), box-shadow 0.25s var(--ease);
 }
 
-.listTitle {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  font-size: var(--step-2);
+.card:hover {
+  transform: translateY(-3px);
 }
 
-.listTitle svg {
+.card:focus-visible {
+  outline: 3px solid var(--gold-400);
+  outline-offset: 3px;
+}
+
+.icon {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  margin-bottom: 0.6rem;
+  border-radius: 50%;
+  background: rgba(212, 162, 58, 0.15);
   color: var(--gold-400);
 }
 
-.badge {
-  padding: 0.25rem 0.6rem;
-  border-radius: 999px;
-  background: var(--gold-500);
-  color: var(--navy-950);
-  font-size: 0.8rem;
+.label {
+  font-size: 0.78rem;
   font-weight: 800;
-  white-space: nowrap;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold-400);
 }
 
-.empty {
-  display: grid;
-  gap: 1rem;
-  justify-items: start;
-  padding-top: 1rem;
-  color: var(--muted-on-dark);
+.value {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(1.05rem, 0.9rem + 0.8vw, 1.4rem);
+  line-height: 1.25;
 }
 
-.lines {
-  list-style: none;
+/* The email address is long: a little smaller, so it fits on one line where it can */
+.email {
+  font-size: clamp(1rem, 0.85rem + 0.6vw, 1.2rem);
 }
 
-.line {
+.whatsapp {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: space-between;
-  gap: 0.5rem 1rem;
-  padding: 0.85rem 0;
-  border-bottom: 1px solid var(--line-dark);
-}
-
-.name {
-  flex: 1 1 12rem;
-  font-weight: 700;
-  color: var(--white);
-  text-decoration: none;
-}
-
-.name:hover {
-  color: var(--gold-300);
-  text-decoration: underline;
-}
-
-.controls {
-  display: flex;
-  align-items: center;
-  gap: 0.25rem;
-}
-
-.qty {
-  display: inline-flex;
-  align-items: center;
-  border: 1px solid var(--line-dark);
-  border-radius: var(--radius-sm);
-}
-
-.qty button,
-.remove {
-  display: grid;
-  place-items: center;
-  width: 44px;
-  height: 44px;
-  background: none;
-  border: 0;
-  color: var(--white);
-}
-
-.qty output {
-  min-width: 1.75rem;
+  justify-content: center;
+  gap: 0.4rem;
+  max-width: 760px;
+  margin: var(--space-5) auto 0;
+  color: var(--ink-2);
   text-align: center;
-  font-weight: 800;
 }
 
-.remove {
-  color: var(--muted-on-dark);
+.whatsapp svg {
+  color: var(--success);
 }
 
-.remove:hover {
-  color: #ff9b8f;
+.instagram {
+  margin-top: var(--space-3);
 }
 
-.more {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  margin-top: 0.5rem;
-  font-weight: 800;
-  color: var(--gold-400);
-  text-decoration: none;
+.instagram svg {
+  color: #c13584;
+}
+
+.whatsapp a {
+  font-weight: 700;
+  color: var(--navy-900);
+}
+
+/* ─── What to include ────────────────────────────────────────────────────── */
+.tips {
+  max-width: 760px;
+  margin: var(--space-7) auto 0;
+  padding: clamp(1.25rem, 1rem + 1.5vw, 2rem);
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+}
+
+.tipsTitle {
+  margin-bottom: var(--space-4);
+  font-size: var(--step-1);
+}
+
+.checks {
+  display: grid;
+  gap: 0.6rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.checks li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  color: var(--ink-2);
+}
+
+.checks svg {
+  flex-shrink: 0;
+  margin-top: 0.2rem;
+  color: var(--gold-600);
+}
+
+.note {
+  margin: var(--space-4) 0 0;
+  font-size: 0.92rem;
+  color: var(--muted);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card {
+    transition: none;
+  }
 }

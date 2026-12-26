@@ -11,7 +11,8 @@
   --gold-300: #f0cf86;
   --gold-400: #e4b858;
   --gold-500: #d4a23a;
-  --gold-600: #a97c22;
+  --gold-600: #7e5b14; /* text gold: 5:1+ on white and cream (WCAG AA) */
+  --gold-deco: #a97c22; /* decorative gold (borders, gradients) */
   --gold-700: #7e5b14;
   --paper: #f5f2ea;
   --paper-2: #ebe6da;
@@ -72,6 +73,13 @@ html {
   scroll-padding-top: calc(var(--header-h) + 1rem);
 }
 
+/* Phones: keep focused items clear of the pinned call / quote bar (WCAG 2.4.11) */
+@media (max-width: 767px) {
+  html {
+    scroll-padding-bottom: calc(84px + env(safe-area-inset-bottom));
+  }
+}
+
 @media (prefers-reduced-motion: no-preference) {
   html {
     scroll-behavior: smooth;
@@ -112,6 +120,8 @@ h2,
 h3,
 h4 {
   margin: 0;
+  overflow-wrap: break-word;
+  hyphens: auto;
   font-family: var(--font-display);
   font-weight: 800;
   line-height: 1.08;
@@ -149,9 +159,18 @@ ol {
 }
 
 :focus-visible {
-  outline: 3px solid var(--gold-400);
-  outline-offset: 2px;
+  /* GOV.UK-style focus: yellow ring with a black outer edge, visible on light and dark backgrounds */
+  outline: 3px solid #ffdd00 !important;
+  outline-offset: 0 !important;
+  box-shadow: 0 0 0 7px #0b0c0c !important;
   border-radius: 4px;
+}
+
+/* Links focused by keyboard also get a yellow highlight behind the text, as on GOV.UK */
+a:not([class]):focus-visible {
+  background-color: #ffdd00;
+  color: #0b0c0c !important;
+  text-decoration: none;
 }
 
 ::selection {

@@ -24,7 +24,8 @@
   letter-spacing: 0.08em;
   text-transform: uppercase;
   text-align: left;
-  white-space: nowrap;
+  white-space: normal; /* headings wrap so the table fits */
+  vertical-align: bottom;
 }
 
 .table thead th {
@@ -96,8 +97,14 @@
 
 .line {
   display: block;
-  white-space: nowrap;
+  /* values wrap when space is short, so the table always fits its container */
+  white-space: normal;
   font-variant-numeric: tabular-nums;
+}
+
+/* Keep short values like "1,100 W" together on one line */
+td .line {
+  min-width: 7ch;
 }
 
 td .line:first-child {

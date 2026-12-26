@@ -3,7 +3,10 @@
     "slug": "about",
     "title": "About Mega Prosound",
     "intro": "We are a team of musicians and sound engineers who hire, sell and install professional audio and musical equipment — and who still play live every week.",
-    "image": { "src": "/images/olakunle-sax.jpg", "alt": "Olakunle Mega, founder of Mega Prosound" },
+    "image": {
+      "src": "/images/olakunle-sax.jpg",
+      "alt": "Olakunle Mega, founder of Mega Prosound"
+    },
     "sections": [
       {
         "heading": "Our story",
@@ -14,7 +17,9 @@
       },
       {
         "heading": "What we believe",
-        "body": ["Good sound should be invisible. When it's right, nobody notices the equipment — they just enjoy the moment."],
+        "body": [
+          "Good sound should be invisible. When it's right, nobody notices the equipment — they just enjoy the moment."
+        ],
         "bullets": [
           "Recommend only what the event really needs",
           "Keep every item clean, tested and ready",
@@ -37,11 +42,36 @@
     "image": null,
     "updatedAt": "2026-10-17",
     "sections": [
-      { "heading": "Who we are", "body": ["Mega Prosound provides sound and musical equipment hire, sales, installation and event services in the United Kingdom. For any privacy question, contact info@megaprosound.com."] },
-      { "heading": "What we collect", "body": ["When you send an enquiry or quote request we collect your name, email address, phone number, event details and any message you include."] },
-      { "heading": "How we use it", "body": ["We use your information only to respond to your enquiry, prepare quotes, deliver our services and keep records required by law. We do not sell your data."] },
-      { "heading": "How long we keep it", "body": ["Enquiries that do not lead to a booking are deleted after 12 months. Booking records are kept for as long as UK accounting rules require."] },
-      { "heading": "Your rights", "body": ["Under UK GDPR you can ask to see, correct or delete your personal data, and you can complain to the Information Commissioner's Office (ico.org.uk)."] }
+      {
+        "heading": "Who we are",
+        "body": [
+          "Mega Prosound provides sound and musical equipment hire, sales, installation and event services in the United Kingdom. For any privacy question, contact mgstudiosandevents@gmail.com."
+        ]
+      },
+      {
+        "heading": "What we collect",
+        "body": [
+          "When you email, call, WhatsApp or message us for a quote we receive your name, contact details, event details and anything else you choose to tell us."
+        ]
+      },
+      {
+        "heading": "How we use it",
+        "body": [
+          "We use your information only to respond to your enquiry, prepare quotes, deliver our services and keep records required by law. We do not sell your data."
+        ]
+      },
+      {
+        "heading": "How long we keep it",
+        "body": [
+          "Enquiries that do not lead to a booking are deleted after 12 months. Booking records are kept for as long as UK accounting rules require."
+        ]
+      },
+      {
+        "heading": "Your rights",
+        "body": [
+          "Under UK GDPR you can ask to see, correct or delete your personal data, and you can complain to the Information Commissioner's Office (ico.org.uk)."
+        ]
+      }
     ]
   },
   "terms-of-hire": {
@@ -51,10 +81,82 @@
     "image": null,
     "updatedAt": "2026-10-17",
     "sections": [
-      { "heading": "Bookings and deposits", "body": ["A booking is confirmed when we receive your signed quote and deposit. The balance is due before the hire date."] },
-      { "heading": "Care of equipment", "body": ["Equipment must be used as intended, kept dry and protected from damage and theft while in your care."] },
-      { "heading": "Damage and loss", "body": ["The hirer is responsible for loss of or damage to equipment during the hire period, other than fair wear and tear."] },
-      { "heading": "Cancellations", "body": ["Cancellation charges depend on how much notice is given. The schedule will be set out in your full terms."] }
+      {
+        "heading": "Bookings and deposits",
+        "body": [
+          "A booking is confirmed when we receive your signed quote and deposit. The balance is due before the hire date."
+        ]
+      },
+      {
+        "heading": "Care of equipment",
+        "body": [
+          "Equipment must be used as intended, kept dry and protected from damage and theft while in your care."
+        ]
+      },
+      {
+        "heading": "Damage and loss",
+        "body": [
+          "The hirer is responsible for loss of or damage to equipment during the hire period, other than fair wear and tear."
+        ]
+      },
+      {
+        "heading": "Cancellations",
+        "body": [
+          "Cancellation charges depend on how much notice is given. The schedule will be set out in your full terms."
+        ]
+      }
+    ]
+  },
+  "accessibility": {
+    "slug": "accessibility",
+    "title": "Accessibility statement",
+    "intro": "We want everyone to be able to use this website, whatever device or assistive technology they use.",
+    "image": null,
+    "updatedAt": "2026-12-24",
+    "sections": [
+      {
+        "heading": "Using this website",
+        "body": [
+          "This website is run by Mega Prosound. You should be able to:"
+        ],
+        "bullets": [
+          "zoom in up to 400% without the text spilling off the screen",
+          "use the whole website with just a keyboard, with a clearly visible focus highlight",
+          "navigate with a screen reader (for example NVDA, JAWS or VoiceOver)",
+          "pause the moving banner slideshow and scrolling list of services, or turn movement off with your device's 'reduce motion' setting",
+          "read every page on phones, tablets and desktops, in portrait or landscape"
+        ]
+      },
+      {
+        "heading": "How accessible this website is",
+        "body": [
+          "We designed and tested this website to meet the Web Content Accessibility Guidelines (WCAG) version 2.2 at level AA, the standard used by GOV.UK. All pages were checked with automated testing (axe-core) and by hand, including keyboard-only use, colour contrast, text resizing and screen sizes from 320 pixels wide.",
+          "Some links take you to other websites, such as Instagram, Facebook and WhatsApp. We are not responsible for how accessible those websites are."
+        ]
+      },
+      {
+        "heading": "Feedback and contact information",
+        "body": [
+          "If you need information on this website in a different format, or you find a problem we haven't spotted, please tell us:"
+        ],
+        "bullets": [
+          "email mgstudiosandevents@gmail.com",
+          "call or WhatsApp +44 (0)7538 243251"
+        ]
+      },
+      {
+        "heading": "What we do next",
+        "body": [
+          "We'll reply within 5 working days. If there is an accessibility problem we'll fix it, or give you the information you need in another way."
+        ]
+      },
+      {
+        "heading": "Technical information",
+        "body": [
+          "This website meets WCAG 2.2 level AA as far as we know. Photos have text descriptions, pages use a logical heading structure, text and controls meet minimum colour contrast, and nothing on the site depends on colour alone.",
+          "This statement was prepared on 24 December 2026. We review it whenever we make significant changes to the website."
+        ]
+      }
     ]
   }
 }

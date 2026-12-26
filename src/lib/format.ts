@@ -30,3 +30,9 @@ export function cx(...parts: (string | false | null | undefined)[]): string {
 export function isExternal(href: string): boolean {
   return /^(https?:|mailto:|tel:|sms:|#)/.test(href);
 }
+
+/** An email address that may only wrap after the "@" (never mid-word), e.g. on small screens. */
+export function emailParts(email: string): [string, string] {
+  const at = email.indexOf('@');
+  return at < 0 ? [email, ''] : [email.slice(0, at + 1), email.slice(at + 1)];
+}

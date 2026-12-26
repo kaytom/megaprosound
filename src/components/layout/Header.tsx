@@ -1,7 +1,6 @@
-import { ChevronDown, ClipboardList, Mail, Menu, Phone, X } from 'lucide-react';
+import { ChevronDown, Mail, Menu, Phone, X } from 'lucide-react';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
-import { useQuote } from '@/context/QuoteContext';
 import { useSite } from '@/context/SiteContext';
 import { cx } from '@/lib/format';
 import type { NavItem } from '@/types/api';
@@ -21,10 +20,15 @@ function isActive(item: NavItem, pathname: string) {
 
 export function Header() {
   const { site, navigation } = useSite();
-  const { count } = useQuote();
   const { pathname, search } = useLocation();
   const [openMenu, setOpenMenu] = useState<string | null>(null);
   const [mobileOpen, setMobileOpen] = useState(false);
+  const burgerRef = useRef<HTMLButtonElement>(null);
+  // Closing the mobile menu (Esc or backdrop) returns focus to the menu button
+  const closeMobile = useCallback(() => {
+    setMobileOpen(false);
+    requestAnimationFrame(() => burgerRef.current?.focus());
+  }, []);
   const [scrolled, setScrolled] = useState(false);
   const headerRef = useRef<HTMLElement>(null);
   const closeTimer = useRef<number | undefined>(undefined);
@@ -57,7 +61,13 @@ export function Header() {
   useEffect(() => {
     if (!openMenu) return;
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') setOpenMenu(null);
+      if (e.key !== 'Escape') return;
+      // Put focus back on the menu's button before the panel (and the link inside it) is hidden
+      const header = headerRef.current;
+      if (header && header.contains(document.activeElement)) {
+        header.querySelector<HTMLButtonElement>('nav button[aria-expanded="true"]')?.focus();
+      }
+      setOpenMenu(null);
     };
     const onDown = (e: PointerEvent) => {
       if (headerRef.current && !headerRef.current.contains(e.target as Node)) setOpenMenu(null);
@@ -193,14 +203,11 @@ export function Header() {
           </nav>
 
           <div className={s.actions}>
-            <Link to="/quote" className={s.quoteBtn} aria-label={`Quote list, ${count} item${count === 1 ? '' : 's'}`}>
-              <ClipboardList size={22} aria-hidden="true" />
-              {count > 0 && <span className={s.count}>{count > 99 ? '99+' : count}</span>}
-            </Link>
             <ButtonLink href={cta.href} size="sm" className={s.cta}>
               {cta.label}
             </ButtonLink>
             <button
+              ref={burgerRef}
               type="button"
               className={s.burger}
               aria-label={mobileOpen ? 'Close menu' : 'Open menu'}
@@ -214,7 +221,7 @@ export function Header() {
         </div>
       </div>
 
-      <MobileNav open={mobileOpen} onClose={() => setMobileOpen(false)} items={primary} cta={cta} site={site} />
+      <MobileNav open={mobileOpen} onClose={closeMobile} items={primary} cta={cta} site={site} />
     </header>
   );
 }

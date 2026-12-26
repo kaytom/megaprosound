@@ -21,7 +21,7 @@ export default function HirePage() {
         title="Equipment hire"
         intro="Professional sound, instruments and lighting — for a night, a weekend or a whole season. Collect it yourself or let us deliver, set up and run it."
         crumbs={[{ label: 'Hire' }]}
-        image="/images/hero-stage.jpg"
+        image="/images/stock/header-hire.webp"
       />
       <Section tone="darker" labelledBy="cat-title">
         <SectionHeading eyebrow="Browse by category" title="Our hire range" id="cat-title" />

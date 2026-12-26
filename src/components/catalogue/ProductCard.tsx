@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom';
 import { formatPrice } from '@/lib/format';
 import type { IconName, Product } from '@/types/api';
 import { Media } from '../ui/Media';
-import { AddToQuote } from './AddToQuote';
+import { ButtonLink } from '../ui/Button';
 import s from './ProductCard.module.css';
 
 const CATEGORY_ICON: Record<string, IconName> = {
@@ -69,7 +69,9 @@ export function ProductCard({ product, mode = 'hire' }: { product: Product; mode
               <strong>{formatPrice(product.salePrice)}</strong>
             )}
           </p>
-          <AddToQuote product={product} size="sm" />
+          <ButtonLink href={`/quote?item=${encodeURIComponent(product.name)}`} size="sm" aria-label={`Get a quote for ${product.name}`}>
+            Get a quote
+          </ButtonLink>
         </div>
       </div>
     </article>

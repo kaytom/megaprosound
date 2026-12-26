@@ -138,6 +138,20 @@ const server = http.createServer(async (req, res) => {
       return res.end();
     }
 
+    // Renamed pages: permanent redirects so links and search rankings carry over
+    const MOVED = [
+      [/^\/our-work(\/.*)?$/, '/events-gallery'],
+      [/^\/contact\/?$/, '/quote'],
+      [/^\/hire\/power-amplifiers\/?$/, '/hire/sound-equipment?sub=power-amplifiers'],
+    ];
+    for (const [from, to] of MOVED) {
+      if (from.test(pathname)) {
+        const sep = to.includes('?') ? '&' : '?';
+        res.writeHead(301, { Location: url.search ? `${to}${sep}${url.search.slice(1)}` : to });
+        return res.end();
+      }
+    }
+
     // Resolve inside dist/ only (blocks ../ path traversal)
     const filePath = path.join(DIST, path.normalize(pathname).replace(/^(\.\.[/\\])+/, ''));
     if (!filePath.startsWith(DIST)) {

@@ -143,8 +143,8 @@
       ]
     },
     {
-      "label": "Our Work",
-      "href": "/our-work"
+      "label": "Events Gallery",
+      "href": "/events-gallery"
     },
     {
       "label": "About",
@@ -210,8 +210,8 @@
           "href": "/about"
         },
         {
-          "label": "Our Work",
-          "href": "/our-work"
+          "label": "Events Gallery",
+          "href": "/events-gallery"
         },
         {
           "label": "FAQs",
@@ -232,6 +232,10 @@
     {
       "label": "Privacy Policy",
       "href": "/privacy-policy"
+    },
+    {
+      "label": "Accessibility",
+      "href": "/accessibility"
     }
   ]
 }

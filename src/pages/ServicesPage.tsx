@@ -22,12 +22,14 @@ export default function ServicesPage() {
         title="Our services"
         intro="One team for the whole job — from a single speaker hire to a permanent church installation or a full event production with a live band."
         crumbs={[{ label: 'Services' }]}
-        image="/images/hero-stage.jpg"
+        image="/images/stock/header-services.webp"
       />
       <Section tone="paper">
         {services.error ? (
           <ErrorState error={services.error} onRetry={services.reload} />
         ) : services.data ? (
+          <>
+          <h2 className="visually-hidden">Our services</h2>
           <ul className={p.cardGrid}>
             {services.data.map((sv) => (
               <li key={sv.slug}>
@@ -35,6 +37,7 @@ export default function ServicesPage() {
               </li>
             ))}
           </ul>
+          </>
         ) : (
           <CardSkeletons count={6} />
         )}

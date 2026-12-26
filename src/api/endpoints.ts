@@ -13,10 +13,8 @@ import type {
   ProductList,
   ProductQuery,
   GalleryPhoto,
-  QuoteInput,
   Service,
   SiteSettings,
-  SubmissionResult,
   Testimonial,
 } from '@/types/api';
 
@@ -57,10 +55,6 @@ export const api = {
   getGallery: (o?: Opts) => request<GalleryPhoto[]>('/gallery', o),
   getTestimonials: (o?: Opts) => request<Testimonial[]>('/testimonials', o),
   getFaqs: (topic?: Faq['topic'], o?: Opts) => request<Faq[]>(`/faqs${qs({ topic })}`, o),
-
-  // Submissions
-  submitQuote: (input: QuoteInput) =>
-    request<SubmissionResult>('/quotes', { method: 'POST', body: input }),
 };
 
 export type Api = typeof api;

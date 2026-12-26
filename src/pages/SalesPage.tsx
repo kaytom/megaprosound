@@ -22,6 +22,7 @@ export default function SalesPage() {
         title="Kit for sale"
         intro="New and ex-hire audio equipment, instruments and accessories — chosen and checked by working engineers, with installation available."
         crumbs={[{ label: 'Sales' }]}
+        image="/images/stock/header-sales.webp"
       >
         <ul className={s.promises}>
           {PROMISES.map((t) => (

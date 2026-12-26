@@ -3,6 +3,7 @@ import { api } from '@/api/endpoints';
 import { CategoryCard } from '@/components/catalogue/CategoryCard';
 import { ProductGrid } from '@/components/catalogue/ProductGrid';
 import { CtaBand } from '@/components/sections/CtaBand';
+import { EventTypeGrid } from '@/components/sections/EventTypeGrid';
 import { FeatureGrid } from '@/components/sections/FeatureGrid';
 import { Hero } from '@/components/sections/Hero';
 import { Marquee } from '@/components/sections/Marquee';
@@ -75,7 +76,7 @@ export default function HomePage() {
         <SectionHeading
           eyebrow="Equipment hire"
           title="What do you need?"
-          subtitle="Pick a category to see the range, or add items to a quote list as you browse."
+          subtitle="Pick a category to see the range, then get in touch for a quote."
           id="hire-title"
           action={
             <ButtonLink href="/hire" variant="ghost" iconRight={<ArrowRight aria-hidden="true" />}>
@@ -110,7 +111,7 @@ export default function HomePage() {
       {/* Event types */}
       <Section tone="white" labelledBy="events-title">
         <SectionHeading eyebrow="Events" title={h.eventTypes.title} subtitle={h.eventTypes.subtitle} id="events-title" align="center" />
-        <FeatureGrid items={h.eventTypes.items} />
+        <EventTypeGrid items={h.eventTypes.items} />
       </Section>
 
       {/* Services */}

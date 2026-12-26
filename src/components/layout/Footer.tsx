@@ -2,6 +2,7 @@ import { Mail, MapPin, MessageCircle, Phone } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useSite } from '@/context/SiteContext';
 import { Logo } from '../ui/Logo';
+import { EmailText } from '../ui/EmailText';
 import { SOCIAL_LABEL, SocialIcon } from '../ui/SocialIcon';
 import s from './Footer.module.css';
 
@@ -59,12 +60,15 @@ export function Footer() {
                   <MessageCircle size={16} aria-hidden="true" />
                   <a href={`https://wa.me/${site.whatsapp.e164}`} target="_blank" rel="noopener noreferrer">
                     WhatsApp us
+                    <span className="visually-hidden"> (opens in a new tab)</span>
                   </a>
                 </li>
               )}
               <li>
                 <Mail size={16} aria-hidden="true" />
-                <a href={`mailto:${site.email}`}>{site.email}</a>
+                <a href={`mailto:${site.email}`}>
+                  <EmailText email={site.email} />
+                </a>
               </li>
               <li>
                 <MapPin size={16} aria-hidden="true" />

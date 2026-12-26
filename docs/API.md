@@ -76,29 +76,13 @@ The website gets **all** of its content from the endpoints below. Today they are
 | GET | `/testimonials` | `Testimonial[]` — return `[]` to hide the section |
 | GET | `/faqs?topic=hire\|sales\|events\|general` | `Faq[]` |
 
-## Submissions
+## Quote requests
 
-| Method | Path | Body | Returns |
-|---|---|---|---|
-
-| POST | `/quotes` | `QuoteInput` (an enquiry plus `hireStart`, `hireEnd`, `delivery`, `items[]`) | `SubmissionResult` |
-
-```json
-// SubmissionResult
-{ "success": true, "reference": "QTE-2026-1001", "message": "Quote request received…" }
-```
-
-Server-side rules the backend should enforce (the UI checks the same things first):
-
-- `name` at least 2 characters, valid `email`, `message` at least 10 characters
-- `company` is a honeypot field: reject the submission if it is not empty
-- `/quotes` requires `hireStart`
-- Rate-limit by IP (the Sure Law contact route's 5 per minute is a good starting point)
-- Email the enquiry to the business (e.g. via Amazon SES) and store it
+There is no submission endpoint. The `/quote` page shows the business email and phone number from `/site`; visitors email or call directly. Product pages link to `/quote?item=<product name>` and service pages to `/quote?topic=<topic>`, which pre-fill the email subject.
 
 ## Suggested backend roadmap
 
 1. **Headless CMS or admin** for products, categories and pages, exposing these endpoints (e.g. Strapi, Payload, Sanity or a small Node/Express + PostgreSQL service).
 2. **Image storage** in S3 with CloudFront, putting the URLs into `image.src`.
 3. **Availability calendar**: add `GET /products/{slug}/availability?from&to` and show it on the product page.
-4. **Online booking and deposits** (Stripe) once quotes are working.
+4. **Online booking and deposits** (Stripe), if you later want customers to book and pay online.

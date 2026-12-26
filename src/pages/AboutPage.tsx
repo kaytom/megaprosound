@@ -23,7 +23,7 @@ export default function AboutPage() {
 
   return (
     <>
-      <PageHeader title={d.title} intro={d.intro} crumbs={[{ label: 'About' }]} />
+      <PageHeader title={d.title} intro={d.intro} crumbs={[{ label: 'About' }]} image="/images/stock/header-about.webp" />
       <Section tone="paper">
         <div className={p.split}>
           <div className={p.prose}>
@@ -47,11 +47,11 @@ export default function AboutPage() {
             ))}
           </div>
           {d.image && (
-            <aside className={`${p.sticky} ${p.aside}`}>
+            <div className={`${p.sticky} ${p.aside}`}>
               <div className={p.rounded}>
                 <Media image={d.image} icon="music" ratio="4 / 5" position="center 15%" fit="cover" />
               </div>
-            </aside>
+            </div>
           )}
         </div>
       </Section>

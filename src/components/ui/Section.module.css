@@ -88,7 +88,7 @@
   width: 3px;
   background: currentColor;
   border-radius: 1px;
-  animation: meter 1.6s ease-in-out infinite;
+  animation: meter 1.6s ease-in-out 3; /* stops within 5s (WCAG 2.2.2) */
 }
 
 .meter i:nth-child(1) {

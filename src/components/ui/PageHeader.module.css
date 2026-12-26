@@ -68,8 +68,14 @@
 }
 
 .crumbs a {
+  /* 24px+ target (WCAG 2.5.8); underlined so links don't rely on colour alone */
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
   color: var(--muted-on-dark);
-  text-decoration: none;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
 }
 
 .crumbs a:hover {

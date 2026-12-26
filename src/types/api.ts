@@ -111,6 +111,8 @@ export interface HeroBlock {
   primaryCta: Cta;
   secondaryCta: Cta;
   image: ImageRef;
+  /** Optional extra photos: the hero cross-fades through image + slides */
+  slides?: ImageRef[];
   badges: string[];
 }
 
@@ -129,6 +131,8 @@ export interface EventType {
   icon: IconName;
   title: string;
   text: string;
+  /** Illustrative photo of this kind of event */
+  image?: ImageRef;
 }
 
 export interface HomePage {
@@ -227,6 +231,8 @@ export interface Service {
   description: string[];
   highlights: string[];
   image: ImageRef;
+  /** Background photo for the service page's header */
+  headerImage?: ImageRef;
   cta: Cta;
 }
 
@@ -261,38 +267,6 @@ export interface Faq {
   question: string;
   answer: string;
   topic: 'hire' | 'sales' | 'events' | 'general';
-}
-
-// ── Submissions ──────────────────────────────────────────────────────────────
-export interface EnquiryInput {
-  name: string;
-  email: string;
-  phone: string;
-  eventType: string;
-  eventDate: string;
-  venue: string;
-  message: string;
-  /** Honeypot – must be empty */
-  company?: string;
-}
-
-export interface QuoteLine {
-  productSlug: string;
-  name: string;
-  quantity: number;
-}
-
-export interface QuoteInput extends EnquiryInput {
-  hireStart: string;
-  hireEnd: string;
-  delivery: 'collect' | 'deliver' | 'deliver-and-setup';
-  items: QuoteLine[];
-}
-
-export interface SubmissionResult {
-  success: boolean;
-  reference?: string;
-  message: string;
 }
 
 export class ApiError extends Error {

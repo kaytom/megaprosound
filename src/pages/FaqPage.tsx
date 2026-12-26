@@ -15,7 +15,7 @@ export default function FaqPage() {
 
   return (
     <>
-      <PageHeader title="Frequently asked questions" intro="Quick answers about hiring, buying and event services." crumbs={[{ label: 'FAQs' }]} />
+      <PageHeader title="Frequently asked questions" intro="Quick answers about hiring, buying and event services." image="/images/stock/header-faqs.webp" crumbs={[{ label: 'FAQs' }]} />
       <Section tone="white" narrow>
         {faqs.error ? <ErrorState error={faqs.error} onRetry={faqs.reload} /> : faqs.data ? <FaqList faqs={faqs.data} /> : <PageLoader />}
       </Section>

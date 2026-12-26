@@ -16,10 +16,8 @@ import pages from './data/pages.json';
 import type {
   Availability,
   Category,
-  EnquiryInput,
   Faq,
   Product,
-  QuoteInput,
 } from '@/types/api';
 
 interface MockResponse {
@@ -35,7 +33,6 @@ const categories: Category[] = (categoriesData as Category[]).map((c) => ({
 
 const ok = (body: unknown): MockResponse => ({ status: 200, body });
 const notFound = (what: string): MockResponse => ({ status: 404, body: { message: `${what} not found` } });
-const badRequest = (message: string): MockResponse => ({ status: 400, body: { success: false, message } });
 
 function filterProducts(params: URLSearchParams) {
   const category = params.get('category');
@@ -61,21 +58,7 @@ function filterProducts(params: URLSearchParams) {
   return { items, total: items.length };
 }
 
-const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
-function validateEnquiry(input: Partial<EnquiryInput> | undefined): string | null {
-  if (!input) return 'Missing form data';
-  if (input.company) return 'Submission rejected';
-  if (!input.name || input.name.trim().length < 2) return 'Please enter your name';
-  if (!input.email || !EMAIL_RE.test(input.email)) return 'Please enter a valid email address';
-  if (!input.message || input.message.trim().length < 10) return 'Please tell us a little more about your event';
-  return null;
-}
-
-let refCounter = 1000;
-const reference = (prefix: string) => `${prefix}-${new Date().getFullYear()}-${++refCounter}`;
-
-export function handleMockRequest(method: string, rawPath: string, body?: unknown): MockResponse {
+export function handleMockRequest(method: string, rawPath: string, _body?: unknown): MockResponse {
   const url = new URL(rawPath, 'http://mock.local');
   const path = url.pathname.replace(/\/$/, '') || '/';
   const seg = path.split('/').filter(Boolean).map(decodeURIComponent);
@@ -119,16 +102,6 @@ export function handleMockRequest(method: string, rawPath: string, body?: unknow
         const topic = url.searchParams.get('topic') as Faq['topic'] | null;
         return ok(topic ? (faqs as Faq[]).filter((f) => f.topic === topic) : faqs);
       }
-    }
-  }
-
-  if (method === 'POST') {
-    if (path === '/quotes') {
-      const q = body as QuoteInput;
-      const err = validateEnquiry(q);
-      if (err) return badRequest(err);
-      if (!q.hireStart) return badRequest('Please choose a hire start date');
-      return ok({ success: true, reference: reference('QTE'), message: 'Quote request received. We will send your itemised quote shortly.' });
     }
   }
 

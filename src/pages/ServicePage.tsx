@@ -30,7 +30,7 @@ export default function ServicePage() {
 
   return (
     <>
-      <PageHeader title={sv.title} intro={sv.summary} crumbs={[{ label: 'Services', href: '/services' }, { label: sv.title }]} />
+      <PageHeader title={sv.title} intro={sv.summary} image={sv.headerImage?.src ?? undefined} crumbs={[{ label: 'Services', href: '/services' }, { label: sv.title }]} />
       <Section tone="paper">
         <div className={p.split}>
           <div className={p.prose}>
@@ -48,7 +48,7 @@ export default function ServicePage() {
               )}
             </div>
           </div>
-          <aside className={`${p.sticky} ${p.aside}`}>
+          <div className={`${p.sticky} ${p.aside}`}>
             <div className={p.rounded}>
               <Media image={sv.image} icon={sv.icon} ratio="4 / 5" label={sv.title} position="center 20%" />
             </div>
@@ -63,7 +63,7 @@ export default function ServicePage() {
                 ))}
               </ul>
             </div>
-          </aside>
+          </div>
         </div>
       </Section>
       {others.length > 0 && (

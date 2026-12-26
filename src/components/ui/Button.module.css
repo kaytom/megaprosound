@@ -14,7 +14,10 @@
   line-height: 1.1;
   text-decoration: none;
   text-align: center;
-  white-space: nowrap;
+  /* wraps on very narrow screens / large text rather than running off the screen */
+  white-space: normal;
+  max-width: 100%;
+  overflow-wrap: anywhere;
   cursor: pointer;
   -webkit-tap-highlight-color: transparent;
   transition:

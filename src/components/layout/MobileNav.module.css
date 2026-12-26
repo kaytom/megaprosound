@@ -156,7 +156,7 @@
   color: #dfe5ef;
   font-weight: 700;
   text-decoration: none;
-  word-break: break-all;
+  overflow-wrap: anywhere;
 }
 
 .socials {
@@ -165,13 +165,19 @@
 }
 
 .socials a {
-  display: grid;
-  place-items: center;
-  width: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  min-width: 44px;
   height: 44px;
-  border-radius: 50%;
+  padding: 0 12px;
+  border-radius: 999px;
   border: 1px solid var(--line-dark);
   color: var(--white);
+  font-weight: 700;
+  font-size: 0.9rem;
+  text-decoration: none;
 }
 
 @media (min-width: 1140px) {

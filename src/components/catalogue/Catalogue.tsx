@@ -126,6 +126,7 @@ export function Catalogue({
         )}
       </div>
 
+      <h2 className="visually-hidden">{availability === 'sale' ? 'Equipment for sale' : 'Equipment to hire'}</h2>
       <p className={s.count} aria-live="polite">
         {loading ? 'Loading equipment…' : data ? `${data.total} item${data.total === 1 ? '' : 's'}` : ''}
       </p>

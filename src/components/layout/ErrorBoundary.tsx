@@ -28,7 +28,7 @@ export class ErrorBoundary extends Component<{ children: ReactNode }, State> {
         <div style={{ maxWidth: 480 }}>
           <h1 style={{ fontSize: '2rem', marginBottom: '1rem' }}>Sorry — something went wrong.</h1>
           <p style={{ color: '#a9b3c6', marginBottom: '1.5rem' }}>
-            Please reload the page. If it keeps happening, call us on <a href="tel:+447946225579" style={{ color: '#e4b858' }}>+44 7946 225579</a>.
+            Please reload the page. If it keeps happening, call us on <a href="tel:+447538243251" style={{ color: '#e4b858' }}>+44 (0)7538 243251</a>.
           </p>
           <button
             type="button"

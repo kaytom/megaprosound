@@ -6,6 +6,7 @@ import type { Cta, NavItem, SiteSettings } from '@/types/api';
 import { ButtonLink } from '../ui/Button';
 import { SOCIAL_LABEL, SocialIcon } from '../ui/SocialIcon';
 import s from './MobileNav.module.css';
+import { EmailText } from '../ui/EmailText';
 
 export function MobileNav({
   open,
@@ -129,12 +130,13 @@ export function MobileNav({
                 <Phone size={18} aria-hidden="true" /> {site.phone.display}
               </a>
               <a href={`mailto:${site.email}`}>
-                <Mail size={18} aria-hidden="true" /> {site.email}
+                <Mail size={18} aria-hidden="true" /> <EmailText email={site.email} />
               </a>
               <div className={s.socials}>
                 {site.socials.map((so) => (
-                  <a key={so.platform} href={so.url} target="_blank" rel="noopener noreferrer" aria-label={SOCIAL_LABEL[so.platform]}>
+                  <a key={so.platform} href={so.url} target="_blank" rel="noopener noreferrer" aria-label={`${SOCIAL_LABEL[so.platform]} ${so.handle} (opens in a new tab)`}>
                     <SocialIcon platform={so.platform} size={20} />
+                    {so.platform === 'instagram' && <span>{so.handle}</span>}
                   </a>
                 ))}
               </div>

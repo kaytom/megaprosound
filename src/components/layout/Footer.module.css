@@ -22,7 +22,7 @@
   background: linear-gradient(180deg, var(--gold-400), var(--gold-700));
   border-radius: 2px 2px 0 0;
   transform-origin: bottom;
-  animation: eq 2.4s ease-in-out infinite;
+  animation: eq 2.4s ease-in-out 2; /* stops within 5s (WCAG 2.2.2) */
 }
 
 @keyframes eq {

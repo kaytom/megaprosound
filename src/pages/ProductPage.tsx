@@ -1,8 +1,6 @@
-import { Check, Minus, Phone, Plus, Truck } from 'lucide-react';
-import { useEffect, useState } from 'react';
+import { Check, Phone, Send, Truck } from 'lucide-react';
 import { useParams } from 'react-router-dom';
 import { api } from '@/api/endpoints';
-import { AddToQuote } from '@/components/catalogue/AddToQuote';
 import { productIcon } from '@/components/catalogue/ProductCard';
 import { ProductGrid } from '@/components/catalogue/ProductGrid';
 import { ButtonLink } from '@/components/ui/Button';
@@ -20,8 +18,6 @@ import s from './ProductPage.module.css';
 export default function ProductPage() {
   const { productSlug = '' } = useParams();
   const { site } = useSite();
-  const [qty, setQty] = useState(1);
-  useEffect(() => setQty(1), [productSlug]);
   const product = useApi(`product:${productSlug}`, (sig) => api.getProduct(productSlug, { signal: sig }));
   const p = product.data;
   const category = useApi(p ? `category:${p.categorySlug}` : null, (sig) => api.getCategory(p!.categorySlug, { signal: sig }));
@@ -87,16 +83,9 @@ export default function ProductPage() {
             <p className={s.vat}>Prices exclude VAT, delivery and crew. Your quote will confirm the total.</p>
 
             <div className={s.buy}>
-              <div className={s.qty} role="group" aria-label="Quantity">
-                <button type="button" onClick={() => setQty((q) => Math.max(1, q - 1))} aria-label="Decrease quantity" disabled={qty <= 1}>
-                  <Minus size={18} aria-hidden="true" />
-                </button>
-                <output aria-live="polite">{qty}</output>
-                <button type="button" onClick={() => setQty((q) => Math.min(99, q + 1))} aria-label="Increase quantity">
-                  <Plus size={18} aria-hidden="true" />
-                </button>
-              </div>
-              <AddToQuote product={p} quantity={qty} size="lg" />
+              <ButtonLink href={`/quote?item=${encodeURIComponent(p.name)}`} size="lg" iconRight={<Send aria-hidden="true" />}>
+                Request a quote
+              </ButtonLink>
             </div>
             {site && (
               <ButtonLink href={`tel:${site.phone.e164}`} variant="link" iconLeft={<Phone aria-hidden="true" />}>

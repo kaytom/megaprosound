@@ -1,6 +1,7 @@
 import { api } from '@/api/endpoints';
 import { Gallery } from '@/components/gallery/Gallery';
 import { CtaBand } from '@/components/sections/CtaBand';
+import { InstagramBand } from '@/components/sections/InstagramBand';
 import { Testimonials } from '@/components/sections/Testimonials';
 import { PageHeader } from '@/components/ui/PageHeader';
 import { Section } from '@/components/ui/Section';
@@ -12,15 +13,15 @@ import { usePageMeta } from '@/hooks/usePageMeta';
 export default function WorkPage() {
   const gallery = useApi('gallery', (sig) => api.getGallery({ signal: sig }));
   const phoneCta = usePhoneCta();
-  usePageMeta('Our Work', 'Photos from weddings, church events, concerts, corporate events and installations by Mega Prosound.');
+  usePageMeta('Events Gallery', 'Photos from weddings, church events, concerts, corporate events and installations by Mega Prosound.');
 
   return (
     <>
       <PageHeader
-        title="Our work"
+        title="Events gallery"
         intro="Photos from recent weddings, church events, concerts and installations — and the sound and lighting behind them."
-        crumbs={[{ label: 'Our Work' }]}
-        image="/images/hero-stage.jpg"
+        crumbs={[{ label: 'Events Gallery' }]}
+        image="/images/gallery/img-3697-2.webp"
       />
       <Section tone="darker">
         {gallery.error ? (
@@ -34,6 +35,7 @@ export default function WorkPage() {
         ) : (
           <Gallery photos={gallery.data} />
         )}
+        <InstagramBand text="We post photos and videos from our latest events, set-ups and live performances." />
       </Section>
       <Testimonials />
       <CtaBand

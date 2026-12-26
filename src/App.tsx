@@ -2,7 +2,6 @@ import { lazy } from 'react';
 import { BrowserRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import { ErrorBoundary } from './components/layout/ErrorBoundary';
 import { Layout } from './components/layout/Layout';
-import { QuoteProvider } from './context/QuoteContext';
 import { SiteProvider } from './context/SiteContext';
 import HomePage from './pages/HomePage';
 
@@ -21,6 +20,12 @@ const FaqPage = lazy(() => import('./pages/FaqPage'));
 const ContentPage = lazy(() => import('./pages/ContentPage'));
 const NotFoundPage = lazy(() => import('./pages/NotFoundPage'));
 
+// The gallery moved from /our-work to /events-gallery.
+function OldGalleryRedirect() {
+  const { search } = useLocation();
+  return <Navigate to={`/events-gallery${search}`} replace />;
+}
+
 // The contact page was removed: old links and bookmarks go to the quote form.
 function ContactRedirect() {
   const { search } = useLocation();
@@ -33,29 +38,29 @@ export default function App() {
       {/* future flags opt in to React Router v7 behaviour and silence upgrade warnings */}
       <BrowserRouter future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
         <SiteProvider>
-          <QuoteProvider>
-            <Routes>
-              <Route element={<Layout />}>
-                <Route index element={<HomePage />} />
-                <Route path="hire" element={<HirePage />} />
-                <Route path="hire/power-amplifiers" element={<Navigate to="/hire/sound-equipment?sub=power-amplifiers" replace />} />
-                <Route path="hire/:categorySlug" element={<CategoryPage />} />
-                <Route path="equipment/:productSlug" element={<ProductPage />} />
-                <Route path="sales" element={<SalesPage />} />
-                <Route path="services" element={<ServicesPage />} />
-                <Route path="services/:serviceSlug" element={<ServicePage />} />
-                <Route path="our-work" element={<WorkPage />} />
-                <Route path="our-work/*" element={<Navigate to="/our-work" replace />} />
-                <Route path="about" element={<AboutPage />} />
-                <Route path="contact" element={<ContactRedirect />} />
-                <Route path="quote" element={<QuotePage />} />
-                <Route path="faqs" element={<FaqPage />} />
-                <Route path="privacy-policy" element={<ContentPage />} />
-                <Route path="terms-of-hire" element={<ContentPage />} />
-                <Route path="*" element={<NotFoundPage />} />
-              </Route>
-            </Routes>
-          </QuoteProvider>
+          <Routes>
+            <Route element={<Layout />}>
+              <Route index element={<HomePage />} />
+              <Route path="hire" element={<HirePage />} />
+              <Route path="hire/power-amplifiers" element={<Navigate to="/hire/sound-equipment?sub=power-amplifiers" replace />} />
+              <Route path="hire/:categorySlug" element={<CategoryPage />} />
+              <Route path="equipment/:productSlug" element={<ProductPage />} />
+              <Route path="sales" element={<SalesPage />} />
+              <Route path="services" element={<ServicesPage />} />
+              <Route path="services/:serviceSlug" element={<ServicePage />} />
+              <Route path="events-gallery" element={<WorkPage />} />
+              {/* Old address (and old case-study links) → the gallery, keeping ?cat= filters */}
+              <Route path="our-work/*" element={<OldGalleryRedirect />} />
+              <Route path="about" element={<AboutPage />} />
+              <Route path="contact" element={<ContactRedirect />} />
+              <Route path="quote" element={<QuotePage />} />
+              <Route path="faqs" element={<FaqPage />} />
+              <Route path="privacy-policy" element={<ContentPage />} />
+              <Route path="terms-of-hire" element={<ContentPage />} />
+              <Route path="accessibility" element={<ContentPage />} />
+              <Route path="*" element={<NotFoundPage />} />
+            </Route>
+          </Routes>
         </SiteProvider>
       </BrowserRouter>
     </ErrorBoundary>

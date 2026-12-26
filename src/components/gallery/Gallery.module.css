@@ -120,8 +120,7 @@
 
 .chipCount {
   margin-left: 0.3rem;
-  font-weight: 600;
-  opacity: 0.65;
+  font-weight: 500; /* lighter than the label, but full colour for contrast */
 }
 
 .overlay {
@@ -255,7 +254,7 @@
 
 .lbCat {
   padding: 0.15rem 0.6rem;
-  border: 1px solid var(--gold-600);
+  border: 1px solid var(--gold-deco);
   border-radius: 999px;
   color: var(--gold-400);
   font-size: 0.75rem;

@@ -1,4 +1,4 @@
-import { useParams } from 'react-router-dom';
+import { useParams, useSearchParams } from 'react-router-dom';
 import { api } from '@/api/endpoints';
 import { Catalogue } from '@/components/catalogue/Catalogue';
 import { CtaBand } from '@/components/sections/CtaBand';
@@ -14,7 +14,10 @@ export default function CategoryPage() {
   const { categorySlug = '' } = useParams();
   const { data: category, error, reload } = useApi(`category:${categorySlug}`, (sig) => api.getCategory(categorySlug, { signal: sig }));
   const phoneCta = usePhoneCta();
-  usePageMeta(category ? `${category.name} Hire` : undefined, category?.summary);
+  const [params] = useSearchParams();
+  // A filter tab (e.g. Power Amplifiers) gets its own page title
+  const sub = category?.subcategories.find((sc) => sc.slug === params.get('sub'));
+  usePageMeta(category ? `${sub ? `${sub.name} – ` : ''}${category.name} Hire` : undefined, category?.summary);
 
   if (error && (error as { status?: number }).status === 404) return <NotFoundPage />;
   if (error) return <ErrorState error={error} onRetry={reload} />;
@@ -43,7 +46,7 @@ export default function CategoryPage() {
       </Section>
       <CtaBand
         title="Need it delivered and set up?"
-        text="Add items to your quote list, or just tell us about your event and we'll build the package."
+        text="Email or call us about your event and we'll put the right package together."
         primaryCta={{ label: 'Get a quote', href: '/quote' }}
         secondaryCta={phoneCta}
       />

@@ -13,13 +13,31 @@
       "href": "/quote"
     },
     "image": {
-      "src": "/images/hero-stage.jpg",
-      "alt": "Line array speakers, digital mixing desk, saxophone and drum kit on a live stage"
+      "src": "/images/stock/hero-festival-crowd.webp",
+      "alt": "Festival crowd in front of a stage lit with bright beams"
     },
     "badges": [
       "Dry hire or full crew",
       "Delivery & set-up",
       "Weddings • Corporate • Church"
+    ],
+    "slides": [
+      {
+        "src": "/images/stock/hero-arena-audience.webp",
+        "alt": "Packed concert audience cheering with phone lights behind"
+      },
+      {
+        "src": "/images/stock/hero-hands-raised.webp",
+        "alt": "Audience with hands raised towards a lit concert stage"
+      },
+      {
+        "src": "/images/stock/hero-stage-lights.webp",
+        "alt": "Concert stage with coloured lighting rig over the crowd"
+      },
+      {
+        "src": "/images/stock/hero-arena-concert.webp",
+        "alt": "Large indoor concert with crowd and stage screens"
+      }
     ]
   },
   "marquee": [
@@ -55,37 +73,115 @@
   ],
   "eventTypes": {
     "title": "Built for every kind of event",
-    "subtitle": "The same pro kit, scaled to the room and the audience.",
+    "subtitle": "From church services and corporate conferences to weddings, parties and sell-out gigs — the same pro kit, scaled to the room and the audience.",
     "items": [
       {
-        "icon": "heart",
-        "title": "Weddings",
-        "text": "Ceremony mics, speeches, live band and dance-floor sound and lighting."
+        "icon": "music",
+        "title": "Concerts & gigs",
+        "text": "Line arrays, monitors, backline and engineers for live bands and artists.",
+        "image": {
+          "src": "/images/stock/event-concerts.webp",
+          "alt": "Crowd at a concert under warm stage lights"
+        }
       },
       {
-        "icon": "briefcase",
-        "title": "Corporate events",
-        "text": "Conferences, awards nights and launches with clear, reliable audio."
-      },
-      {
-        "icon": "party",
-        "title": "Private parties",
-        "text": "Birthdays, anniversaries and celebrations, from DJ rigs to full bands."
+        "icon": "speaker",
+        "title": "Festivals & outdoor stages",
+        "text": "Weatherproof PA, stage power and lighting for big outdoor crowds.",
+        "image": {
+          "src": "/images/stock/event-festivals.webp",
+          "alt": "Festival crowd making heart shapes towards the stage"
+        }
       },
       {
         "icon": "church",
         "title": "Church & worship",
-        "text": "Services, conventions and outreach — plus permanent installations."
+        "text": "Services, conventions and outreach — plus permanent installations.",
+        "image": {
+          "src": "/images/stock/event-church.webp",
+          "alt": "Choir singing in a church before the congregation"
+        }
       },
       {
-        "icon": "music",
-        "title": "Concerts & live music",
-        "text": "Line arrays, monitors, backline and engineers for live performance."
+        "icon": "mic",
+        "title": "Choirs & classical concerts",
+        "text": "Natural, balanced sound for choirs, orchestras and soloists.",
+        "image": {
+          "src": "/images/stock/event-choirs-classical.webp",
+          "alt": "Choir and orchestra performing to a full concert hall"
+        }
       },
       {
-        "icon": "waveform",
-        "title": "Live recording",
-        "text": "Multitrack capture of performances, rehearsals and services."
+        "icon": "heart",
+        "title": "Weddings",
+        "text": "Speeches, live band and dance-floor sound and lighting for the reception.",
+        "image": {
+          "src": "/images/stock/event-weddings.webp",
+          "alt": "Wedding guests dancing at an evening reception"
+        }
+      },
+      {
+        "icon": "heart",
+        "title": "Wedding ceremonies",
+        "text": "Discreet ceremony mics and music, indoors or outdoors.",
+        "image": {
+          "src": "/images/stock/event-wedding-ceremonies.webp",
+          "alt": "Outdoor wedding ceremony aisle lined with flowers"
+        }
+      },
+      {
+        "icon": "party",
+        "title": "Private parties",
+        "text": "DJ rigs, live bands and lighting for parties of every size.",
+        "image": {
+          "src": "/images/stock/event-parties.webp",
+          "alt": "Guests dancing at an outdoor party"
+        }
+      },
+      {
+        "icon": "party",
+        "title": "Birthdays & celebrations",
+        "text": "Anniversaries, milestone birthdays and family celebrations.",
+        "image": {
+          "src": "/images/stock/event-celebrations.webp",
+          "alt": "Party lights strung above a celebration"
+        }
+      },
+      {
+        "icon": "briefcase",
+        "title": "Corporate conferences",
+        "text": "Clear speech, presentation audio and big-screen support.",
+        "image": {
+          "src": "/images/stock/event-conferences.webp",
+          "alt": "Conference audience watching a speaker on a big screen"
+        }
+      },
+      {
+        "icon": "briefcase",
+        "title": "Awards & gala nights",
+        "text": "Walk-up music, stage mics, lighting and an engineer on the night.",
+        "image": {
+          "src": "/images/stock/event-awards.webp",
+          "alt": "Audience applauding at an awards evening"
+        }
+      },
+      {
+        "icon": "building",
+        "title": "Meetings & seminars",
+        "text": "Microphones, speakers and AV for boardrooms and training rooms.",
+        "image": {
+          "src": "/images/stock/event-meetings.webp",
+          "alt": "Boardroom set up for a meeting with a projector"
+        }
+      },
+      {
+        "icon": "mic",
+        "title": "Presentations & launches",
+        "text": "Lectern and headset mics, playback and room sound for launches.",
+        "image": {
+          "src": "/images/stock/event-presentations.webp",
+          "alt": "Delegates applauding at a conference"
+        }
       }
     ]
   },
@@ -95,7 +191,7 @@
     "steps": [
       {
         "title": "Tell us about your event",
-        "text": "Add kit to your quote list or just describe the venue, guest numbers and what's happening."
+        "text": "Email or call us with the date, venue, guest numbers and what's happening."
       },
       {
         "title": "Get a tailored quote",
@@ -145,8 +241,8 @@
       "href": "/quote"
     },
     "secondaryCta": {
-      "label": "Call +44 7946 225579",
-      "href": "tel:+447946225579"
+      "label": "Call +44 (0)7538 243251",
+      "href": "tel:+447538243251"
     }
   }
 }

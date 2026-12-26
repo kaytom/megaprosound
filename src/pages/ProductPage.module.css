@@ -139,37 +139,8 @@
   width: 100%;
 }
 
-.qty {
-  display: inline-flex;
-  align-items: center;
-  border: 1.5px solid var(--line);
-  border-radius: var(--radius-sm);
-  background: var(--white);
-}
-
-.qty button {
-  display: grid;
-  place-items: center;
-  width: 48px;
-  height: 52px;
-  background: none;
-  border: 0;
-  color: var(--navy-900);
-}
-
-.qty button:disabled {
-  opacity: 0.35;
-}
-
-.qty output {
-  min-width: 2.25rem;
-  text-align: center;
-  font-weight: 800;
-  font-size: 1.1rem;
-}
-
 @media (max-width: 479px) {
-  .buy > button {
+  .buy > a {
     flex: 1;
   }
 }

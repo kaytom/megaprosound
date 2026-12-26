@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom';
 import { formatPrice } from '@/lib/format';
 import type { Product } from '@/types/api';
 import { Media } from '../ui/Media';
-import { AddToQuote } from './AddToQuote';
+import { ButtonLink } from '../ui/Button';
 import { productIcon } from './ProductCard';
 import s from './ProductTable.module.css';
 
@@ -34,7 +34,8 @@ function SpecValue({ value }: { value?: string }) {
  */
 export function ProductTable({ products, columns }: { products: Product[]; columns: TableColumn[] }) {
   return (
-    <div className={s.wrap}>
+    // Focusable, named region: on tablets the table scrolls sideways, and keyboard users must be able to scroll it
+    <div className={s.wrap} role="region" aria-label="Comparison table (scrolls sideways on smaller screens)" tabIndex={0}>
       <table className={s.table}>
         <thead>
           <tr>
@@ -71,7 +72,9 @@ export function ProductTable({ products, columns }: { products: Product[]; colum
                 ))}
                 <td className={s.action} data-label="Hire">
                   <span className={s.price}>{p.dayRate == null ? 'Price on request' : `${formatPrice(p.dayRate)} / day`}</span>
-                  <AddToQuote product={p} size="sm" />
+                  <ButtonLink href={`/quote?item=${encodeURIComponent(p.name)}`} size="sm" aria-label={`Get a quote for ${p.name}`}>
+                    Get a quote
+                  </ButtonLink>
                 </td>
               </tr>
             );
@@ -79,7 +82,7 @@ export function ProductTable({ products, columns }: { products: Product[]; colum
         </tbody>
       </table>
       <p className={s.note}>
-        Manufacturer ratings, per channel unless stated. Not sure which amp suits your speakers? Add any of them to your quote and we'll match the
+        Manufacturer ratings, per channel unless stated. Not sure which amp suits your speakers? Ask for a quote and we'll match the
         system for you.
       </p>
     </div>

@@ -5,7 +5,7 @@ React website for **Mega Prosound**: sound and musical equipment hire, sales, in
 - **React 18 + TypeScript + Vite**, React Router, CSS Modules (no UI framework lock-in)
 - **All content comes from API endpoints**, stubbed in the browser until the backend exists (`docs/API.md`)
 - **Mobile-first and responsive**: phones, tablets and desktops; iOS/iPadOS 15+, Android Chrome/Samsung Internet, and current Chrome, Edge, Firefox and Safari
-- **Quote list**: visitors add equipment while browsing, then send one quote request
+- **Request a quote**: every product links to a quote page showing the business email and phone number (the email opens pre-filled with the item)
 - Code-split pages, accessible navigation (keyboard, screen readers, reduced motion), SEO meta per page, sitemap and robots
 
 ## Quick start
@@ -60,17 +60,16 @@ See `gallery/README.md` for details.
 src/
   api/
     client.ts        request() — mock or live, chosen by VITE_API_MODE
-    endpoints.ts     typed functions: api.getProducts(), api.submitQuote() …
+    endpoints.ts     typed functions: api.getProducts(), api.getGallery() …
     mock/            stub backend: router.ts + data/*.json
   types/api.ts       the API contract (shared by UI and mock)
   hooks/             useApi (fetch + cache), usePageMeta (SEO), useScrollReveal
-  context/           SiteContext (settings + nav), QuoteContext (quote list)
+  context/           SiteContext (settings + nav)
   components/
     layout/          Header (mega menu), MobileNav, Footer, Layout, ErrorBoundary
     ui/              Button, Logo, Icon, Section, Media, PageHeader, States
     sections/        Hero, Marquee, FeatureGrid, ProcessSteps, Testimonials, CtaBand …
-    catalogue/       Catalogue (search + filters), ProductCard, CategoryCard, AddToQuote
-    forms/           Field components, EnquiryForm (contact + quote)
+    catalogue/       Catalogue (search + filters), ProductCard, ProductTable, CategoryCard
   pages/             one file per route
   styles/global.css  design tokens (colours, type scale, spacing) + reset
 server/server.mjs    zero-dependency production server (static + SPA fallback + /health)

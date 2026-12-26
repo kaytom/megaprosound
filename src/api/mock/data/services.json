@@ -8,9 +8,24 @@
       "Choose from our range of professional PA systems, mixing desks, microphones, musical instruments and lighting. Hire for a day, a weekend or a whole season.",
       "Collect from us and run it yourself (dry hire), or let us deliver, set up and sound-check. For bigger shows we supply an engineer to run the system all night."
     ],
-    "highlights": ["Daily, weekend and long-term rates", "Dry hire or full crew", "Delivery and collection", "Every item tested before it leaves"],
-    "image": { "src": "/images/hero-stage.jpg", "alt": "Line array and mixing desk ready for a show" },
-    "cta": { "label": "Browse hire equipment", "href": "/hire" }
+    "highlights": [
+      "Daily, weekend and long-term rates",
+      "Dry hire or full crew",
+      "Delivery and collection",
+      "Every item tested before it leaves"
+    ],
+    "image": {
+      "src": "/images/stock/service-equipment-hire.webp",
+      "alt": "Singer and band performing on a lit stage to an audience"
+    },
+    "cta": {
+      "label": "Browse hire equipment",
+      "href": "/hire"
+    },
+    "headerImage": {
+      "src": "/images/stock/service-header-equipment-hire.webp",
+      "alt": "Party crowd dancing under colourful stage lights"
+    }
   },
   {
     "slug": "equipment-sales",
@@ -21,9 +36,23 @@
       "Buying a system for your church, venue, band or home studio? We sell new equipment and carefully maintained ex-hire stock, and we'll help you choose what genuinely fits your room and budget.",
       "Every sale can include delivery, set-up and training so your team is confident from day one."
     ],
-    "highlights": ["New and ex-hire stock", "Advice from working engineers", "Optional installation and training"],
-    "image": { "src": null, "alt": "Equipment for sale" },
-    "cta": { "label": "See kit for sale", "href": "/sales" }
+    "highlights": [
+      "New and ex-hire stock",
+      "Advice from working engineers",
+      "Optional installation and training"
+    ],
+    "image": {
+      "src": "/images/stock/service-equipment-sales.webp",
+      "alt": "Band on stage with the front row cheering"
+    },
+    "cta": {
+      "label": "See kit for sale",
+      "href": "/sales"
+    },
+    "headerImage": {
+      "src": "/images/stock/service-header-equipment-sales.webp",
+      "alt": "Modern meeting room with screen and seating"
+    }
   },
   {
     "slug": "installation",
@@ -34,9 +63,24 @@
       "We design and install permanent audio systems that sound great and are simple to use: speakers placed for even coverage, tidy cabling, and a mixer your volunteers or staff can actually operate.",
       "We start with a site visit, then provide a design and fixed quote. After installation we train your team and remain on hand for support."
     ],
-    "highlights": ["Free site visit and recommendation", "Clean, safe installation", "Training for your team", "Ongoing support and servicing"],
-    "image": { "src": null, "alt": "Installed sound system" },
-    "cta": { "label": "Book a site visit", "href": "/quote?topic=installation" }
+    "highlights": [
+      "Free site visit and recommendation",
+      "Clean, safe installation",
+      "Training for your team",
+      "Ongoing support and servicing"
+    ],
+    "image": {
+      "src": "/images/stock/service-installation-church.webp",
+      "alt": "Modern church auditorium with projection screens, seen from the sound desk"
+    },
+    "cta": {
+      "label": "Book a site visit",
+      "href": "/quote?topic=installation"
+    },
+    "headerImage": {
+      "src": "/images/stock/service-header-installation-church.webp",
+      "alt": "Moving-head lights rigged on a truss in a church auditorium"
+    }
   },
   {
     "slug": "live-recording",
@@ -47,9 +91,23 @@
       "Capture your performance properly. We record every microphone and instrument on its own track so the result can be mixed and mastered to a professional standard.",
       "Ideal for live albums, worship recordings, showcase videos and archive recordings of special services."
     ],
-    "highlights": ["Up to 32 tracks recorded live", "Mixing and mastering", "Audio delivered ready for video and streaming"],
-    "image": { "src": null, "alt": "Live recording session" },
-    "cta": { "label": "Talk about a recording", "href": "/quote?topic=recording" }
+    "highlights": [
+      "Up to 32 tracks recorded live",
+      "Mixing and mastering",
+      "Audio delivered ready for video and streaming"
+    ],
+    "image": {
+      "src": "/images/stock/service-live-recording-studio.webp",
+      "alt": "Recording studio control room with a large mixing console and a window into the live room"
+    },
+    "cta": {
+      "label": "Talk about a recording",
+      "href": "/quote?topic=recording"
+    },
+    "headerImage": {
+      "src": "/images/stock/service-header-live-recording-studio.webp",
+      "alt": "Modern recording studio control room with studio monitors and acoustic panels"
+    }
   },
   {
     "slug": "event-production",
@@ -60,9 +118,23 @@
       "From conferences and awards evenings to weddings, birthdays and thanksgiving services, we take care of the technical side so you can focus on your guests.",
       "We plan the kit around your venue and running order, set everything up, run it on the day and pack it all away afterwards."
     ],
-    "highlights": ["Venue-specific planning", "Engineer on the day", "Sound and lighting from one supplier"],
-    "image": { "src": "/images/hero-stage.jpg", "alt": "Stage set for an event" },
-    "cta": { "label": "Plan my event", "href": "/quote" }
+    "highlights": [
+      "Venue-specific planning",
+      "Engineer on the day",
+      "Sound and lighting from one supplier"
+    ],
+    "image": {
+      "src": "/images/stock/service-event-production.webp",
+      "alt": "Outdoor festival crowd gathered at a stage"
+    },
+    "cta": {
+      "label": "Plan my event",
+      "href": "/quote"
+    },
+    "headerImage": {
+      "src": "/images/stock/service-header-event-production.webp",
+      "alt": "Event hall set for a reception with festoon lighting"
+    }
   },
   {
     "slug": "live-band",
@@ -73,8 +145,18 @@
       "Our sister act, MegaLive Entertainment, is a premium live band led by vocalist and saxophonist Olakunle Mega. It performs at weddings, corporate events, personal parties and religious events.",
       "Book the band and the sound system together for one simple, all-in-one package."
     ],
-    "highlights": ["Vocals and saxophone", "All-in-one live music and sound system", "Weddings, corporate, parties and church events"],
-    "image": { "src": "/images/olakunle-sax.jpg", "alt": "Olakunle Mega with his saxophone" },
-    "cta": { "label": "Book the band", "href": "/quote?topic=live-band" }
+    "highlights": [
+      "Vocals and saxophone",
+      "All-in-one live music and sound system",
+      "Weddings, corporate, parties and church events"
+    ],
+    "image": {
+      "src": "/images/olakunle-sax.jpg",
+      "alt": "Olakunle Mega with his saxophone"
+    },
+    "cta": {
+      "label": "Book the band",
+      "href": "/quote?topic=live-band"
+    }
   }
 ]
